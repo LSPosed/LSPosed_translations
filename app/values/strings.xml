@@ -281,6 +281,8 @@
     <string name="settings_theme_pure_black_summary">Use a pure black background in dark mode</string>
     <string name="settings_theme_group_interface">Interface</string>
     <string name="settings_theme_group_navigation">Navigation</string>
+    <string name="settings_navigation_badge">Navigation badge</string>
+    <string name="settings_navigation_badge_summary">Show enabled module and available update counts on the navigation bar</string>
     <string name="settings_palette_style">Palette style</string>
     <string name="settings_palette_style_summary">Tonal algorithm used to derive the Material 3 palette</string>
     <string name="settings_color_spec">Color spec</string>

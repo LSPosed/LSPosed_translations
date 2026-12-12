@@ -273,6 +273,8 @@
     <string name="settings_theme_pure_black_summary">深色模式下使用純黑背景</string>
     <string name="settings_theme_group_interface">介面</string>
     <string name="settings_theme_group_navigation">導覽</string>
+    <string name="settings_navigation_badge">導覽列標記</string>
+    <string name="settings_navigation_badge_summary">在導覽列顯示已啟用模組及可更新模組的數量</string>
     <string name="settings_palette_style">調色盤風格</string>
     <string name="settings_palette_style_summary">用於衍生 Material 3 調色盤的色調演算法</string>
     <string name="settings_color_spec">色彩規範</string>

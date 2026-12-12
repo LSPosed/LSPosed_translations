@@ -272,6 +272,8 @@
     <string name="settings_theme_pure_black_summary">深色模式下使用纯黑背景</string>
     <string name="settings_theme_group_interface">界面</string>
     <string name="settings_theme_group_navigation">导航</string>
+    <string name="settings_navigation_badge">导航栏角标</string>
+    <string name="settings_navigation_badge_summary">在导航栏显示已启用模块和可更新模块的数量</string>
     <string name="settings_palette_style">调色板风格</string>
     <string name="settings_palette_style_summary">用于推导 Material 3 调色板的色调算法</string>
     <string name="settings_color_spec">色彩规范</string>
