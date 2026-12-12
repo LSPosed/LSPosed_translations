@@ -153,7 +153,7 @@
     <string name="repo_cdn_default">Bawaan</string>
     <string name="repo_cdn_backup">Cadangan</string>
     <string name="settings_show_hidden_icon_apps_enabled">Paksa aplikasi untuk menampilkan ikon peluncur</string>
-    <string name="settings_show_hidden_icon_apps_enabled_summary">Setelah Android 10, aplikasi tidak diizinkan menyembunyikan ikon peluncurnya. Matikan untuk menonaktifkan fitur sistem ini</string>
+    <string name="settings_show_hidden_icon_apps_enabled_summary">Setelah Android 10, aplikasi tidak diizinkan menyembunyikan ikon peluncurnya. Matikan untuk menonaktifkan fitur sistem ini.</string>
     <string name="settings_group_system">Sistem</string>
     <string name="settings_language">Bahasa</string>
     <string name="settings_translation_contributors">Kontributor terjemahan</string>
@@ -168,24 +168,24 @@
     <string name="settings_xposed_api_call_protection">Proteksi panggilan API Xposed</string>
     <string name="settings_xposed_api_call_protection_summary">Memblokir kode modul yang dimuat secara dinamis untuk menggunakan API Xposed, ini mungkin mengganggu beberapa modul namun lebih aman</string>
     <string name="settings_disable_inline_hooks">Nonaktifkan inline hook</string>
-    <string name="settings_disable_inline_hooks_summary">Menonaktifkan inline hook untuk aplikasi yang terdaftar. Ini berisiko menyebabkan malfungsi atau rusak acak. Gunakan hanya jika aplikasi tertentu tidak dapat dibuka</string>
+    <string name="settings_disable_inline_hooks_summary">Menonaktifkan inline hook untuk aplikasi yang terdaftar. Ini berisiko menyebabkan malfungsi atau rusak acak. Gunakan hanya jika aplikasi tertentu tidak dapat dibuka.</string>
     <string name="failed_to_save_disable_inline_hooks_list">Gagal menyimpan daftar aplikasi dengan inline hook yang dinonaktifkan</string>
     <string name="settings_enable_predictive_back">Gestur kembali prediktif</string>
     <string name="settings_enable_predictive_back_summary">Aktifkan dukungan untuk gestur kembali prediktif</string>
-    <string name="settings_enable_swipe_dismiss">Gestur geser kembali</string>
+    <string name="settings_enable_swipe_dismiss">Gestur geser untuk kembali</string>
     <string name="settings_enable_swipe_dismiss_summary">Geser dari tepi layar untuk kembali ke halaman sebelumnya</string>
     <string name="settings_tapjacking_protection">Mitigasi tapjacking</string>
     <string name="settings_tapjacking_protection_summary">Memblokir input sentuhan saat antarmuka tertutup untuk mencegah serangan tapjacking</string>
 
     <!-- Module Repo -->
-    <string name="module_readme">Baca Aku</string>
+    <string name="module_readme">Baca Saya</string>
     <string name="module_releases">Rilis</string>
     <string name="module_information">Informasi</string>
     <string name="module_information_homepage">Halaman utama</string>
     <string name="module_information_source_url">Kode sumber</string>
     <string name="module_information_collaborators">Kolaborator</string>
     <string name="module_release_view_assets">Aset</string>
-    <string name="menu_open_in_browser">Buka di browser</string>
+    <string name="menu_open_in_browser">Buka di peramban</string>
     <string name="menu_share">Bagikan</string>
     <string name="module_release_load_more">Tampilkan versi lama</string>
     <string name="module_release_no_more">Tidak ada rilis</string>
@@ -227,20 +227,20 @@
     <string name="developer_mode_summary">Izinkan pengelolaan pengaturan dan cakupan LSPosed menggunakan alat CLI</string>
     <string name="safe_mode_disabled_title">Nonaktifkan mode aman</string>
     <string name="safe_mode_disabled_summary">Cegah masuk ke mode aman saat komponen sistem terus berhenti</string>
-    <string name="hook_debug_summary">Izinkan pencatatan informasi debug hook dari proses di-hook yang dapat memengaruhi kinerja</string>
-    <string name="dump_hook_debug_title">Ekstrak info debug hook</string>
-    <string name="dump_hook_debug_summary">Ekstrak informasi debug hook ke /data/adb/lspd/log</string>
-    <string name="dump_hook_success">Berhasil diekstrak ke %s</string>
-    <string name="dump_hook_failed">Gagal mengekstrak</string>
+    <string name="hook_debug_summary">Izinkan ekspor info debugging hook dari proses yang di-hook, yang dapat memengaruhi performa</string>
+    <string name="dump_hook_debug_title">Ekspor info debug hook</string>
+    <string name="dump_hook_debug_summary">Ekspor info debug hook ke /data/adb/lspd/log</string>
+    <string name="dump_hook_success">Diekspor ke %s</string>
+    <string name="dump_hook_failed">Gagal mengekspor</string>
     <string name="log_to_daemon_title">Log ke daemon</string>
-    <string name="log_to_daemon_summary">Hal ini dapat mencegah aplikasi membaca log modul, tetapi dapat memengaruhi kinerja</string>
+    <string name="log_to_daemon_summary">Hal ini dapat mencegah aplikasi membaca log modul, tetapi dapat memengaruhi performa</string>
     <plurals name="disable_success_message">
         <item quantity="other">Modul %d dinonaktifkan</item>
     </plurals>
 
     <!-- Compose Activity -->
-    <string name="follow_system">Sistem</string>
-    <string name="unknown_author">Pengembang tidak diketahui</string>
+    <string name="follow_system">Ikuti sistem</string>
+    <string name="unknown_author">Pembuat tidak diketahui</string>
     <string name="unknown_version">Versi tidak diketahui</string>
     <string name="unknown_asset">Aset tidak diketahui</string>
     <string name="download_asset">Unduh</string>
@@ -259,10 +259,10 @@
     <string name="settings_ui_summary">Pilih gaya antarmuka</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_theme_summary">Pilih mode tema aplikasi</string>
-    <string name="settings_theme_mode_system">Sistem</string>
+    <string name="settings_theme_mode_system">Ikuti sistem</string>
     <string name="settings_theme_mode_light">Terang</string>
     <string name="settings_theme_mode_dark">Gelap</string>
-    <string name="settings_theme_mode_monet_system">Monet (Sistem)</string>
+    <string name="settings_theme_mode_monet_system">Monet (Ikuti sistem)</string>
     <string name="settings_theme_mode_monet_light">Monet (Terang)</string>
     <string name="settings_theme_mode_monet_dark">Monet (Gelap)</string>
     <string name="settings_key_color">Warna aksen</string>
@@ -275,6 +275,8 @@
     <string name="settings_theme_pure_black_summary">Gunakan latar belakang hitam pekat dalam mode gelap</string>
     <string name="settings_theme_group_interface">Antarmuka</string>
     <string name="settings_theme_group_navigation">Navigasi</string>
+    <string name="settings_navigation_badge">Lencana navigasi</string>
+    <string name="settings_navigation_badge_summary">Tampilkan jumlah modul aktif dan pembaruan tersedia pada bilah navigasi</string>
     <string name="settings_palette_style">Gaya palet</string>
     <string name="settings_palette_style_summary">Algoritma tonal yang digunakan untuk menghasilkan palet Material 3</string>
     <string name="settings_color_spec">Spesifikasi warna</string>
