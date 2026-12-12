@@ -272,6 +272,11 @@
     <string name="settings_key_color_default">ברירת מחדל</string>
     <string name="settings_theme_entry">הגדרות ערכת נושא</string>
     <string name="settings_theme_entry_summary">מצב ערכת הנושא, צבע הדגשה, סגנון לוח הצבעים ועוד</string>
+    <string name="settings_monet">הפעלת Monet</string>
+    <string name="settings_theme_pure_black">רקע שחור לחלוטין</string>
+    <string name="settings_theme_pure_black_summary">שימוש ברקע שחור לחלוטין במצב כהה</string>
+    <string name="settings_theme_group_interface">ממשק</string>
+    <string name="settings_theme_group_navigation">ניווט</string>
     <string name="settings_palette_style">סגנון לוח הצבעים</string>
     <string name="settings_palette_style_summary">אלגוריתם הגוונים המשמש להפקת לוח הצבעים של Material 3</string>
     <string name="settings_color_spec">מפרט צבעים</string>
@@ -281,9 +286,6 @@
     <string name="settings_enable_blur">טשטוש</string>
     <string name="settings_enable_blur_summary">הפעל אפקט טשטוש עבור הסרגל העליון והתחתון</string>
     <string name="settings_floating_bottom_bar">סרגל תחתון צף</string>
-    <string name="settings_floating_bottom_bar_summary">השתמש בסרגל תחתון צף בסגנון Apple</string>
-    <string name="settings_enable_glass">זכוכית נוזלית</string>
-    <string name="settings_enable_glass_summary">הפעל אפקט זכוכית נוזלית עבור הסרגל התחתון הצף</string>
     <string name="refresh_pulling">משוך למטה כדי לרענן</string>
     <string name="refresh_release">שחרר כדי לרענן</string>
     <string name="refresh_refresh">מרענן…</string>

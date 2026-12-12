@@ -268,6 +268,11 @@ Ovaj se postupak ne može poništiti.</item>
     <string name="settings_key_color_default">Zadano</string>
     <string name="settings_theme_entry">Postavke teme</string>
     <string name="settings_theme_entry_summary">Način rada teme, boja isticanja, stil palete i više</string>
+    <string name="settings_monet">Omogući Monet</string>
+    <string name="settings_theme_pure_black">Potpuno crna pozadina</string>
+    <string name="settings_theme_pure_black_summary">Koristi potpuno crnu pozadinu u tamnom načinu rada</string>
+    <string name="settings_theme_group_interface">Sučelje</string>
+    <string name="settings_theme_group_navigation">Navigacija</string>
     <string name="settings_palette_style">Stil palete</string>
     <string name="settings_palette_style_summary">Algoritam tona koji se upotrebljava za izvođenje Material 3 palete</string>
     <string name="settings_color_spec">Specifikacija boja</string>
@@ -277,9 +282,6 @@ Ovaj se postupak ne može poništiti.</item>
     <string name="settings_enable_blur">Zamućenje</string>
     <string name="settings_enable_blur_summary">Omogućite učinak zamućenja za gornju i donju traku</string>
     <string name="settings_floating_bottom_bar">Lebdeća donja traka</string>
-    <string name="settings_floating_bottom_bar_summary">Upotrijebite lebdeću donju traku u stilu Applea</string>
-    <string name="settings_enable_glass">Tekuće staklo</string>
-    <string name="settings_enable_glass_summary">Omogućite učinak tekućeg stakla za lebdeću donju traku</string>
     <string name="refresh_pulling">Povucite prema dolje za osvježavanje</string>
     <string name="refresh_release">Otvorite za osvježavanje</string>
     <string name="refresh_refresh">Osvježavanje…</string>

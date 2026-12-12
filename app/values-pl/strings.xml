@@ -272,6 +272,11 @@ Tej operacji nie można cofnąć.</item>
     <string name="settings_key_color_default">Domyślny</string>
     <string name="settings_theme_entry">Ustawienia motywu</string>
     <string name="settings_theme_entry_summary">Tryb motywu, kolor akcentu, styl palety i inne</string>
+    <string name="settings_monet">Włącz Monet</string>
+    <string name="settings_theme_pure_black">Idealnie czarne tło</string>
+    <string name="settings_theme_pure_black_summary">Używaj idealnie czarnego tła w trybie ciemnym</string>
+    <string name="settings_theme_group_interface">Interfejs</string>
+    <string name="settings_theme_group_navigation">Nawigacja</string>
     <string name="settings_palette_style">Styl palety</string>
     <string name="settings_palette_style_summary">Algorytm tonalny używany do wygenerowania palety Material 3</string>
     <string name="settings_color_spec">Specyfikacja kolorów</string>
@@ -281,9 +286,6 @@ Tej operacji nie można cofnąć.</item>
     <string name="settings_enable_blur">Rozmycie</string>
     <string name="settings_enable_blur_summary">Włącz efekt rozmycia dla górnego i dolnego paska</string>
     <string name="settings_floating_bottom_bar">Pływający dolny pasek</string>
-    <string name="settings_floating_bottom_bar_summary">Użyj pływającego dolnego paska w stylu Apple</string>
-    <string name="settings_enable_glass">Płynne szkło</string>
-    <string name="settings_enable_glass_summary">Włącz efekt płynnego szkła dla pływającego dolnego paska</string>
     <string name="refresh_pulling">Przeciągnij w dół, aby odświeżyć</string>
     <string name="refresh_release">Puść, aby odświeżyć</string>
     <string name="refresh_refresh">Odświeżanie…</string>

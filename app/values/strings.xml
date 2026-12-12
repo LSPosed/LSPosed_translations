@@ -276,6 +276,11 @@
     <string name="settings_key_color_default">Default</string>
     <string name="settings_theme_entry">Theme settings</string>
     <string name="settings_theme_entry_summary">Theme mode, accent color, palette style and more</string>
+    <string name="settings_monet">Enable Monet</string>
+    <string name="settings_theme_pure_black">Pure black background</string>
+    <string name="settings_theme_pure_black_summary">Use a pure black background in dark mode</string>
+    <string name="settings_theme_group_interface">Interface</string>
+    <string name="settings_theme_group_navigation">Navigation</string>
     <string name="settings_palette_style">Palette style</string>
     <string name="settings_palette_style_summary">Tonal algorithm used to derive the Material 3 palette</string>
     <string name="settings_color_spec">Color spec</string>
@@ -285,9 +290,6 @@
     <string name="settings_enable_blur">Blur</string>
     <string name="settings_enable_blur_summary">Enable blur effect for top and bottom bars</string>
     <string name="settings_floating_bottom_bar">Floating bottom bar</string>
-    <string name="settings_floating_bottom_bar_summary">Use Apple-like style floating bottom bar</string>
-    <string name="settings_enable_glass">Liquid glass</string>
-    <string name="settings_enable_glass_summary">Enable liquid glass effect for floating bottom bar</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">Pull down to refresh</string>

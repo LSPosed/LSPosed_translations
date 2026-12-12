@@ -268,6 +268,11 @@ Questa operazione non può essere annullata.</item>
     <string name="settings_key_color_default">Predefinito</string>
     <string name="settings_theme_entry">Impostazioni del tema</string>
     <string name="settings_theme_entry_summary">Modalità del tema, colore di accento, stile della tavolozza e altro</string>
+    <string name="settings_monet">Attiva Monet</string>
+    <string name="settings_theme_pure_black">Sfondo nero puro</string>
+    <string name="settings_theme_pure_black_summary">Usa uno sfondo nero puro in modalità scura</string>
+    <string name="settings_theme_group_interface">Interfaccia</string>
+    <string name="settings_theme_group_navigation">Navigazione</string>
     <string name="settings_palette_style">Stile della tavolozza</string>
     <string name="settings_palette_style_summary">Algoritmo tonale usato per derivare la tavolozza Material 3</string>
     <string name="settings_color_spec">Specifica dei colori</string>
@@ -277,9 +282,6 @@ Questa operazione non può essere annullata.</item>
     <string name="settings_enable_blur">Sfocatura</string>
     <string name="settings_enable_blur_summary">Attiva l\'effetto sfocatura per le barre superiore e inferiore</string>
     <string name="settings_floating_bottom_bar">Barra inferiore flottante</string>
-    <string name="settings_floating_bottom_bar_summary">Usa una barra inferiore flottante in stile Apple</string>
-    <string name="settings_enable_glass">Vetro liquido</string>
-    <string name="settings_enable_glass_summary">Attiva l\'effetto vetro liquido per la barra inferiore flottante</string>
     <string name="refresh_pulling">Trascina verso il basso per aggiornare</string>
     <string name="refresh_release">Rilascia per aggiornare</string>
     <string name="refresh_refresh">Aggiornamento…</string>

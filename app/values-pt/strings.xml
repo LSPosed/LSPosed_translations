@@ -268,6 +268,11 @@ Esta operação não pode ser anulada.</item>
     <string name="settings_key_color_default">Predefinido</string>
     <string name="settings_theme_entry">Definições de tema</string>
     <string name="settings_theme_entry_summary">Modo de tema, cor de destaque, estilo da paleta e mais</string>
+    <string name="settings_monet">Ativar Monet</string>
+    <string name="settings_theme_pure_black">Fundo preto puro</string>
+    <string name="settings_theme_pure_black_summary">Usar um fundo preto puro no modo escuro</string>
+    <string name="settings_theme_group_interface">Interface</string>
+    <string name="settings_theme_group_navigation">Navegação</string>
     <string name="settings_palette_style">Estilo da paleta</string>
     <string name="settings_palette_style_summary">Algoritmo tonal utilizado para derivar a paleta do Material 3</string>
     <string name="settings_color_spec">Especificação de cor</string>
@@ -277,9 +282,6 @@ Esta operação não pode ser anulada.</item>
     <string name="settings_enable_blur">Desfoque</string>
     <string name="settings_enable_blur_summary">Ativar o efeito de desfoque nas barras superior e inferior</string>
     <string name="settings_floating_bottom_bar">Barra inferior flutuante</string>
-    <string name="settings_floating_bottom_bar_summary">Utilizar uma barra inferior flutuante ao estilo da Apple</string>
-    <string name="settings_enable_glass">Vidro líquido</string>
-    <string name="settings_enable_glass_summary">Ativar o efeito de vidro líquido na barra inferior flutuante</string>
     <string name="refresh_pulling">Deslize para baixo para atualizar</string>
     <string name="refresh_release">Solte para atualizar</string>
     <string name="refresh_refresh">A atualizar…</string>

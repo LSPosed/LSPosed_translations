@@ -264,6 +264,11 @@ Denne handling kan ikke fortrydes.</item>
     <string name="settings_key_color_default">Standard</string>
     <string name="settings_theme_entry">Temaindstillinger</string>
     <string name="settings_theme_entry_summary">Tematilstand, accentfarve, paletstil med mere</string>
+    <string name="settings_monet">Aktivér Monet</string>
+    <string name="settings_theme_pure_black">Helt sort baggrund</string>
+    <string name="settings_theme_pure_black_summary">Brug en helt sort baggrund i mørk tilstand</string>
+    <string name="settings_theme_group_interface">Brugerflade</string>
+    <string name="settings_theme_group_navigation">Navigation</string>
     <string name="settings_palette_style">Paletstil</string>
     <string name="settings_palette_style_summary">Tonealgoritmen, der bruges til at udlede Material 3-paletten</string>
     <string name="settings_color_spec">Farvespecifikation</string>
@@ -273,9 +278,6 @@ Denne handling kan ikke fortrydes.</item>
     <string name="settings_enable_blur">Sløring</string>
     <string name="settings_enable_blur_summary">Aktivér sløringseffekt for øverste og nederste bjælke</string>
     <string name="settings_floating_bottom_bar">Svævende bundbjælke</string>
-    <string name="settings_floating_bottom_bar_summary">Brug en svævende bundbjælke i Apple-lignende stil</string>
-    <string name="settings_enable_glass">Flydende glas</string>
-    <string name="settings_enable_glass_summary">Aktivér effekten flydende glas for den svævende bundbjælke</string>
     <string name="refresh_pulling">Træk ned for at opdatere</string>
     <string name="refresh_release">Slip for at opdatere</string>
     <string name="refresh_refresh">Opdaterer…</string>

@@ -264,6 +264,11 @@ Tätä toimintoa ei voi peruuttaa.</item>
     <string name="settings_key_color_default">Oletus</string>
     <string name="settings_theme_entry">Teema-asetukset</string>
     <string name="settings_theme_entry_summary">Teematila, korostusväri, paletin tyyli ja paljon muuta</string>
+    <string name="settings_monet">Ota Monet käyttöön</string>
+    <string name="settings_theme_pure_black">Täysin musta tausta</string>
+    <string name="settings_theme_pure_black_summary">Käytä täysin mustaa taustaa tummassa tilassa</string>
+    <string name="settings_theme_group_interface">Käyttöliittymä</string>
+    <string name="settings_theme_group_navigation">Navigointi</string>
     <string name="settings_palette_style">Paletin tyyli</string>
     <string name="settings_palette_style_summary">Sävyalgoritmi, jolla Material 3 -paletti johdetaan</string>
     <string name="settings_color_spec">Värimääritys</string>
@@ -273,9 +278,6 @@ Tätä toimintoa ei voi peruuttaa.</item>
     <string name="settings_enable_blur">Sumennus</string>
     <string name="settings_enable_blur_summary">Ota sumennustehoste käyttöön ylä- ja alapalkissa</string>
     <string name="settings_floating_bottom_bar">Kelluva alapalkki</string>
-    <string name="settings_floating_bottom_bar_summary">Käytä Applen tyylistä kelluvaa alapalkkia</string>
-    <string name="settings_enable_glass">Nestemäinen lasi</string>
-    <string name="settings_enable_glass_summary">Ota nestemäisen lasin tehoste käyttöön kelluvassa alapalkissa</string>
     <string name="refresh_pulling">Vedä alas päivittääksesi</string>
     <string name="refresh_release">Päivitä vapauttamalla</string>
     <string name="refresh_refresh">Päivitetään…</string>

@@ -267,6 +267,11 @@
     <string name="settings_key_color_default">Predeterminado</string>
     <string name="settings_theme_entry">Configuración del tema</string>
     <string name="settings_theme_entry_summary">Modo de tema, color de acento, estilo de paleta y más</string>
+    <string name="settings_monet">Activar Monet</string>
+    <string name="settings_theme_pure_black">Fondo negro puro</string>
+    <string name="settings_theme_pure_black_summary">Usar un fondo negro puro en el modo oscuro</string>
+    <string name="settings_theme_group_interface">Interfaz</string>
+    <string name="settings_theme_group_navigation">Navegación</string>
     <string name="settings_palette_style">Estilo de paleta</string>
     <string name="settings_palette_style_summary">Algoritmo tonal usado para derivar la paleta de Material 3</string>
     <string name="settings_color_spec">Especificación de color</string>
@@ -276,9 +281,6 @@
     <string name="settings_enable_blur">Desenfoque</string>
     <string name="settings_enable_blur_summary">Activa el efecto de desenfoque en las barras superior e inferior</string>
     <string name="settings_floating_bottom_bar">Barra de navegación flotante</string>
-    <string name="settings_floating_bottom_bar_summary">Usa una barra de navegación flotante de estilo similar al de Apple</string>
-    <string name="settings_enable_glass">Liquid Glass</string>
-    <string name="settings_enable_glass_summary">Activa el efecto de Liquid Glass en la barra de navegación flotante</string>
     <!-- Refresh -->
     <string name="refresh_pulling">Desliza hacia abajo para actualizar</string>
     <string name="refresh_release">Suelta para actualizar</string>

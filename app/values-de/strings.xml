@@ -264,6 +264,11 @@ Dieser Vorgang kann nicht rückgängig gemacht werden.</item>
     <string name="settings_key_color_default">Standard</string>
     <string name="settings_theme_entry">Design-Einstellungen</string>
     <string name="settings_theme_entry_summary">Designmodus, Akzentfarbe, Palettenstil und mehr</string>
+    <string name="settings_monet">Monet aktivieren</string>
+    <string name="settings_theme_pure_black">Rein schwarzer Hintergrund</string>
+    <string name="settings_theme_pure_black_summary">Im Dunkelmodus einen rein schwarzen Hintergrund verwenden</string>
+    <string name="settings_theme_group_interface">Benutzeroberfläche</string>
+    <string name="settings_theme_group_navigation">Navigation</string>
     <string name="settings_palette_style">Palettenstil</string>
     <string name="settings_palette_style_summary">Farbtonalgorithmus zur Ableitung der Material 3-Palette</string>
     <string name="settings_color_spec">Farbspezifikation</string>
@@ -273,9 +278,6 @@ Dieser Vorgang kann nicht rückgängig gemacht werden.</item>
     <string name="settings_enable_blur">Unschärfe</string>
     <string name="settings_enable_blur_summary">Unschärfeeffekt für obere und untere Leiste aktivieren</string>
     <string name="settings_floating_bottom_bar">Schwebende untere Leiste</string>
-    <string name="settings_floating_bottom_bar_summary">Schwebende untere Leiste im Apple-ähnlichen Stil verwenden</string>
-    <string name="settings_enable_glass">Flüssigglas</string>
-    <string name="settings_enable_glass_summary">Flüssigglas-Effekt für die schwebende untere Leiste aktivieren</string>
     <string name="refresh_pulling">Zum Aktualisieren nach unten ziehen</string>
     <string name="refresh_release">Zum Aktualisieren loslassen</string>
     <string name="refresh_refresh">Wird aktualisiert…</string>

@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">پیش‌فرض</string>
     <string name="settings_theme_entry">تنظیمات طرح‌زمینه</string>
     <string name="settings_theme_entry_summary">حالت طرح‌زمینه، رنگ تأکیدی، سبک پالت و موارد دیگر</string>
+    <string name="settings_monet">فعال‌سازی Monet</string>
+    <string name="settings_theme_pure_black">پس‌زمینهٔ کاملاً سیاه</string>
+    <string name="settings_theme_pure_black_summary">در حالت تیره از پس‌زمینهٔ کاملاً سیاه استفاده شود</string>
+    <string name="settings_theme_group_interface">رابط کاربری</string>
+    <string name="settings_theme_group_navigation">پیمایش</string>
     <string name="settings_palette_style">سبک پالت</string>
     <string name="settings_palette_style_summary">الگوریتم تنال مورد استفاده برای استخراج پالت Material 3</string>
     <string name="settings_color_spec">مشخصات رنگ</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">تاری</string>
     <string name="settings_enable_blur_summary">فعال کردن افکت تاری برای نوارهای بالا و پایین</string>
     <string name="settings_floating_bottom_bar">نوار پایین شناور</string>
-    <string name="settings_floating_bottom_bar_summary">استفاده از نوار پایین شناور به سبک Apple</string>
-    <string name="settings_enable_glass">شیشه مایع</string>
-    <string name="settings_enable_glass_summary">فعال کردن افکت شیشه مایع برای نوار پایین شناور</string>
     <string name="refresh_pulling">برای تازه‌سازی به پایین بکشید</string>
     <string name="refresh_release">برای تازه‌سازی رها کنید</string>
     <string name="refresh_refresh">در حال تازه‌سازی…</string>

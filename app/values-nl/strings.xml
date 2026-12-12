@@ -264,6 +264,11 @@ Deze handeling kan niet ongedaan worden gemaakt.</item>
     <string name="settings_key_color_default">Standaard</string>
     <string name="settings_theme_entry">Thema-instellingen</string>
     <string name="settings_theme_entry_summary">Themamodus, accentkleur, paletstijl en meer</string>
+    <string name="settings_monet">Monet inschakelen</string>
+    <string name="settings_theme_pure_black">Pikzwarte achtergrond</string>
+    <string name="settings_theme_pure_black_summary">Gebruik een pikzwarte achtergrond in de donkere modus</string>
+    <string name="settings_theme_group_interface">Interface</string>
+    <string name="settings_theme_group_navigation">Navigatie</string>
     <string name="settings_palette_style">Paletstijl</string>
     <string name="settings_palette_style_summary">Toonaardalgoritme dat wordt gebruikt om het Material 3-palet af te leiden</string>
     <string name="settings_color_spec">Kleurspecificatie</string>
@@ -273,9 +278,6 @@ Deze handeling kan niet ongedaan worden gemaakt.</item>
     <string name="settings_enable_blur">Vervaging</string>
     <string name="settings_enable_blur_summary">Schakel het vervagingseffect voor de bovenste en onderste balk in</string>
     <string name="settings_floating_bottom_bar">Zwevende onderbalk</string>
-    <string name="settings_floating_bottom_bar_summary">Gebruik een zwevende onderbalk in Apple-stijl</string>
-    <string name="settings_enable_glass">Vloeibaar glas</string>
-    <string name="settings_enable_glass_summary">Schakel het vloeibaar-glaseffect voor de zwevende onderbalk in</string>
     <string name="refresh_pulling">Trek omlaag om te vernieuwen</string>
     <string name="refresh_release">Laat los om te vernieuwen</string>
     <string name="refresh_refresh">Vernieuwen…</string>

@@ -264,6 +264,11 @@ Hierdie bewerking kan nie ongedaan gemaak word nie.</item>
     <string name="settings_key_color_default">Verstek</string>
     <string name="settings_theme_entry">Tema-instellings</string>
     <string name="settings_theme_entry_summary">Temamodus, aksentkleur, paletstyl en meer</string>
+    <string name="settings_monet">Aktiveer Monet</string>
+    <string name="settings_theme_pure_black">Suiwer swart agtergrond</string>
+    <string name="settings_theme_pure_black_summary">Gebruik ’n suiwer swart agtergrond in donker modus</string>
+    <string name="settings_theme_group_interface">Koppelvlak</string>
+    <string name="settings_theme_group_navigation">Navigasie</string>
     <string name="settings_palette_style">Paletstyl</string>
     <string name="settings_palette_style_summary">Toonalgoritme wat gebruik word om die Material 3-palet af te lei</string>
     <string name="settings_color_spec">Kleurspek</string>
@@ -273,9 +278,6 @@ Hierdie bewerking kan nie ongedaan gemaak word nie.</item>
     <string name="settings_enable_blur">Vervaaging</string>
     <string name="settings_enable_blur_summary">Aktiveer die vervaagingseffek vir die boonste en onderste balke</string>
     <string name="settings_floating_bottom_bar">Swevende onderbalk</string>
-    <string name="settings_floating_bottom_bar_summary">Gebruik \'n swevende onderbalk in Apple-styl</string>
-    <string name="settings_enable_glass">Vloeibare glas</string>
-    <string name="settings_enable_glass_summary">Aktiveer die vloeibare-glas-effek vir die swevende onderbalk</string>
     <string name="refresh_pulling">Trek af om te verfris</string>
     <string name="refresh_release">Laat los om te verfris</string>
     <string name="refresh_refresh">Verfris tans…</string>

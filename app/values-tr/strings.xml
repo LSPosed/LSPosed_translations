@@ -275,6 +275,11 @@
     <string name="settings_key_color_default">Varsayılan</string>
     <string name="settings_theme_entry">Tema ayarları</string>
     <string name="settings_theme_entry_summary">Tema modu, vurgu rengi, palet stili ve daha fazlası</string>
+    <string name="settings_monet">Monet\'i etkinleştir</string>
+    <string name="settings_theme_pure_black">Saf siyah arka plan</string>
+    <string name="settings_theme_pure_black_summary">Koyu modda saf siyah arka plan kullan</string>
+    <string name="settings_theme_group_interface">Arayüz</string>
+    <string name="settings_theme_group_navigation">Gezinme</string>
     <string name="settings_palette_style">Palet stili</string>
     <string name="settings_palette_style_summary">Material 3 paletini türetmek için tonlama algoritması kullanıldı</string>
     <string name="settings_color_spec">Renk özellikleri</string>
@@ -284,9 +289,6 @@
     <string name="settings_enable_blur">Bulanıklık</string>
     <string name="settings_enable_blur_summary">Üst ve alttaki çubuklarda bulanıklık efektini etkinleştir</string>
     <string name="settings_floating_bottom_bar">Yüzen alt çubuk</string>
-    <string name="settings_floating_bottom_bar_summary">Apple tarzı yüzen alt çubuk kullan</string>
-    <string name="settings_enable_glass">Akışkan cam efekti</string>
-    <string name="settings_enable_glass_summary">Yüzen alt çubuk için akışkan cam efektini etkinleştir</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">Yenilemek için aşağı çek</string>

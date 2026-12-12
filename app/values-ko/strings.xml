@@ -271,6 +271,11 @@
     <string name="settings_key_color_default">기본값</string>
     <string name="settings_theme_entry">테마 설정</string>
     <string name="settings_theme_entry_summary">테마 모드, 강조 색상, 팔레트 스타일 등을 설정합니다</string>
+    <string name="settings_monet">Monet 사용</string>
+    <string name="settings_theme_pure_black">순수 검정 배경</string>
+    <string name="settings_theme_pure_black_summary">다크 모드에서 순수 검정 배경 사용</string>
+    <string name="settings_theme_group_interface">인터페이스</string>
+    <string name="settings_theme_group_navigation">탐색</string>
     <string name="settings_palette_style">팔레트 스타일</string>
     <string name="settings_palette_style_summary">Material 3 팔레트를 도출하는 데 사용할 색조 알고리즘입니다</string>
     <string name="settings_color_spec">색상 사양</string>
@@ -280,9 +285,6 @@
     <string name="settings_enable_blur">블러</string>
     <string name="settings_enable_blur_summary">상단 및 하단 바에 블러 효과를 적용합니다</string>
     <string name="settings_floating_bottom_bar">플로팅 하단 바</string>
-    <string name="settings_floating_bottom_bar_summary">Apple 스타일의 플로팅 하단 바를 사용합니다</string>
-    <string name="settings_enable_glass">리퀴드 글래스</string>
-    <string name="settings_enable_glass_summary">플로팅 하단 바에 리퀴드 글래스 효과를 적용합니다</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">당겨서 새로고침</string>

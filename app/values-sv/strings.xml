@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">Standard</string>
     <string name="settings_theme_entry">Temainställningar</string>
     <string name="settings_theme_entry_summary">Temaläge, accentfärg, palettstil med mera</string>
+    <string name="settings_monet">Aktivera Monet</string>
+    <string name="settings_theme_pure_black">Helsvart bakgrund</string>
+    <string name="settings_theme_pure_black_summary">Använd helsvart bakgrund i mörkt läge</string>
+    <string name="settings_theme_group_interface">Gränssnitt</string>
+    <string name="settings_theme_group_navigation">Navigering</string>
     <string name="settings_palette_style">Palettstil</string>
     <string name="settings_palette_style_summary">Tonalgoritmen som används för att härleda Material 3-paletten</string>
     <string name="settings_color_spec">Färgspecifikation</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">Oskärpa</string>
     <string name="settings_enable_blur_summary">Aktivera oskärpa för de övre och nedre fälten</string>
     <string name="settings_floating_bottom_bar">Flytande nedre fält</string>
-    <string name="settings_floating_bottom_bar_summary">Använd ett flytande nedre fält i Apple-liknande stil</string>
-    <string name="settings_enable_glass">Liquid Glass</string>
-    <string name="settings_enable_glass_summary">Aktivera Liquid Glass-effekten för det flytande nedre fältet</string>
     <string name="refresh_pulling">Dra ned för att uppdatera</string>
     <string name="refresh_release">Släpp för att uppdatera</string>
     <string name="refresh_refresh">Uppdaterar…</string>

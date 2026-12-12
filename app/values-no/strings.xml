@@ -264,6 +264,11 @@ Denne handlingen kan ikke angres.</item>
     <string name="settings_key_color_default">Standard</string>
     <string name="settings_theme_entry">Temainnstillinger</string>
     <string name="settings_theme_entry_summary">Temamodus, aksentfarge, palettstil og mer</string>
+    <string name="settings_monet">Aktiver Monet</string>
+    <string name="settings_theme_pure_black">Helt svart bakgrunn</string>
+    <string name="settings_theme_pure_black_summary">Bruk helt svart bakgrunn i mørk modus</string>
+    <string name="settings_theme_group_interface">Grensesnitt</string>
+    <string name="settings_theme_group_navigation">Navigasjon</string>
     <string name="settings_palette_style">Palettstil</string>
     <string name="settings_palette_style_summary">Tonealgoritmen som brukes til å utlede Material 3-paletten</string>
     <string name="settings_color_spec">Fargespesifikasjon</string>
@@ -273,9 +278,6 @@ Denne handlingen kan ikke angres.</item>
     <string name="settings_enable_blur">Uskarphet</string>
     <string name="settings_enable_blur_summary">Aktiver uskarphetseffekt for topp- og bunnlinjen</string>
     <string name="settings_floating_bottom_bar">Svevende bunnlinje</string>
-    <string name="settings_floating_bottom_bar_summary">Bruk en svevende bunnlinje i Apple-lignende stil</string>
-    <string name="settings_enable_glass">Flytende glass</string>
-    <string name="settings_enable_glass_summary">Aktiver flytende glasseffekt for den svevende bunnlinjen</string>
     <string name="refresh_pulling">Dra ned for å oppdatere</string>
     <string name="refresh_release">Slipp for å oppdatere</string>
     <string name="refresh_refresh">Oppdaterer…</string>

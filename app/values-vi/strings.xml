@@ -271,6 +271,11 @@
     <string name="settings_key_color_default">Mặc định</string>
     <string name="settings_theme_entry">Cài đặt chủ đề</string>
     <string name="settings_theme_entry_summary">Chế độ chủ đề, màu nhấn, kiểu bảng màu và hơn thế nữa</string>
+    <string name="settings_monet">Kích hoạt Monet</string>
+    <string name="settings_theme_pure_black">Nền đen thuần</string>
+    <string name="settings_theme_pure_black_summary">Dùng nền đen thuần trong chế độ tối</string>
+    <string name="settings_theme_group_interface">Giao diện</string>
+    <string name="settings_theme_group_navigation">Điều hướng</string>
     <string name="settings_palette_style">Kiểu bảng màu</string>
     <string name="settings_palette_style_summary">Thuật toán tông màu được sử dụng để suy ra bảng màu Material 3</string>
     <string name="settings_color_spec">Thông số màu sắc</string>
@@ -280,9 +285,6 @@
     <string name="settings_enable_blur">Mờ</string>
     <string name="settings_enable_blur_summary">Bật hiệu ứng mờ cho thanh trên và dưới</string>
     <string name="settings_floating_bottom_bar">Thanh phía dưới nổi</string>
-    <string name="settings_floating_bottom_bar_summary">Sử dụng thanh phía dưới nổi theo phong cách Apple</string>
-    <string name="settings_enable_glass">Liquid Glass</string>
-    <string name="settings_enable_glass_summary">Kích hoạt hiệu ứng Liquid Glass cho thanh phía dưới nổi</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">Kéo xuống để làm mới</string>

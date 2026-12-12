@@ -268,6 +268,11 @@ Cette opération est irréversible.</item>
     <string name="settings_key_color_default">Par défaut</string>
     <string name="settings_theme_entry">Paramètres du thème</string>
     <string name="settings_theme_entry_summary">Mode de thème, couleur d’accentuation, style de palette, etc.</string>
+    <string name="settings_monet">Activer Monet</string>
+    <string name="settings_theme_pure_black">Fond noir pur</string>
+    <string name="settings_theme_pure_black_summary">Utiliser un fond noir pur en mode sombre</string>
+    <string name="settings_theme_group_interface">Interface</string>
+    <string name="settings_theme_group_navigation">Navigation</string>
     <string name="settings_palette_style">Style de palette</string>
     <string name="settings_palette_style_summary">Algorithme tonal utilisé pour dériver la palette Material 3</string>
     <string name="settings_color_spec">Spécification de couleur</string>
@@ -277,9 +282,6 @@ Cette opération est irréversible.</item>
     <string name="settings_enable_blur">Flou</string>
     <string name="settings_enable_blur_summary">Activer l’effet de flou pour les barres supérieure et inférieure</string>
     <string name="settings_floating_bottom_bar">Barre inférieure flottante</string>
-    <string name="settings_floating_bottom_bar_summary">Utiliser une barre inférieure flottante de style Apple</string>
-    <string name="settings_enable_glass">Verre liquide</string>
-    <string name="settings_enable_glass_summary">Activer l’effet de verre liquide pour la barre inférieure flottante</string>
     <string name="refresh_pulling">Tirez vers le bas pour actualiser</string>
     <string name="refresh_release">Relâchez pour actualiser</string>
     <string name="refresh_refresh">Actualisation…</string>

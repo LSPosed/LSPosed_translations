@@ -268,6 +268,11 @@ Aquesta operació no es pot desfer.</item>
     <string name="settings_key_color_default">Predeterminat</string>
     <string name="settings_theme_entry">Configuració del tema</string>
     <string name="settings_theme_entry_summary">Mode de tema, color d\'èmfasi, estil de paleta i més</string>
+    <string name="settings_monet">Activa Monet</string>
+    <string name="settings_theme_pure_black">Fons negre pur</string>
+    <string name="settings_theme_pure_black_summary">Utilitza un fons negre pur en mode fosc</string>
+    <string name="settings_theme_group_interface">Interfície</string>
+    <string name="settings_theme_group_navigation">Navegació</string>
     <string name="settings_palette_style">Estil de paleta</string>
     <string name="settings_palette_style_summary">Algorisme tonal emprat per derivar la paleta de Material 3</string>
     <string name="settings_color_spec">Especificació de color</string>
@@ -277,9 +282,6 @@ Aquesta operació no es pot desfer.</item>
     <string name="settings_enable_blur">Desenfocament</string>
     <string name="settings_enable_blur_summary">Activa l\'efecte de desenfocament a les barres superior i inferior</string>
     <string name="settings_floating_bottom_bar">Barra inferior flotant</string>
-    <string name="settings_floating_bottom_bar_summary">Utilitza una barra inferior flotant d\'estil Apple</string>
-    <string name="settings_enable_glass">Vidre líquid</string>
-    <string name="settings_enable_glass_summary">Activa l\'efecte de vidre líquid a la barra inferior flotant</string>
     <string name="refresh_pulling">Estira cap avall per actualitzar</string>
     <string name="refresh_release">Deixa anar per actualitzar</string>
     <string name="refresh_refresh">S\'està actualitzant…</string>

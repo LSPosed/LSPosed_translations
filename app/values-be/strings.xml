@@ -277,6 +277,11 @@
     <string name="settings_key_color_default">Па змаўчанні</string>
     <string name="settings_theme_entry">Налады тэмы</string>
     <string name="settings_theme_entry_summary">Рэжым тэмы, акцэнтны колер, стыль палітры і іншае</string>
+    <string name="settings_monet">Уключыць Monet</string>
+    <string name="settings_theme_pure_black">Чыста чорны фон</string>
+    <string name="settings_theme_pure_black_summary">Выкарыстоўваць чыста чорны фон у цёмным рэжыме</string>
+    <string name="settings_theme_group_interface">Інтэрфейс</string>
+    <string name="settings_theme_group_navigation">Навігацыя</string>
     <string name="settings_palette_style">Стыль палітры</string>
     <string name="settings_palette_style_summary">Танальны алгарытм, які выкарыстоўваецца для атрымання палітры Material 3</string>
     <string name="settings_color_spec">Спецыфікацыя колеру</string>
@@ -286,9 +291,6 @@
     <string name="settings_enable_blur">Размыццё</string>
     <string name="settings_enable_blur_summary">Уключыць эфект размыцця для верхняй і ніжняй палос</string>
     <string name="settings_floating_bottom_bar">Плаваючая ніжняя панэль</string>
-    <string name="settings_floating_bottom_bar_summary">Выкарыстоўваць плаваючую ніжнюю панэль у стылі Apple</string>
-    <string name="settings_enable_glass">Вадкае шкло</string>
-    <string name="settings_enable_glass_summary">Уключыць эфект вадкага шкла для плаваючай ніжняй панэлі</string>
   
     <!-- Refresh -->
     <string name="refresh_pulling">Пацягніце ўніз, каб абнавіць</string>

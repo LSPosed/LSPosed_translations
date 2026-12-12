@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">පෙරනිමි</string>
     <string name="settings_theme_entry">තේමා සැකසුම්</string>
     <string name="settings_theme_entry_summary">තේමා ප්‍රකාරය, අවධාරක වර්ණය, වර්ණ පුවරු විලාසය සහ තවත්</string>
+    <string name="settings_monet">Monet සබල කරන්න</string>
+    <string name="settings_theme_pure_black">තද කළු පසුබිම</string>
+    <string name="settings_theme_pure_black_summary">අඳුරු ප්‍රකාරයේදී තද කළු පසුබිමක් භාවිත කරන්න</string>
+    <string name="settings_theme_group_interface">අතුරුමුහුණත</string>
+    <string name="settings_theme_group_navigation">සංචාලනය</string>
     <string name="settings_palette_style">වර්ණ පුවරු විලාසය</string>
     <string name="settings_palette_style_summary">Material 3 වර්ණ පුවරුව ව්‍යුත්පන්න කිරීමට භාවිත කරන ස්වර ඇල්ගොරිතමය</string>
     <string name="settings_color_spec">වර්ණ පිරිවිතරය</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">බොඳ කිරීම</string>
     <string name="settings_enable_blur_summary">ඉහළ සහ පහළ තීරු සඳහා බොඳ කිරීමේ බලපෑම සක්‍රිය කරන්න</string>
     <string name="settings_floating_bottom_bar">පාවෙන පහළ තීරුව</string>
-    <string name="settings_floating_bottom_bar_summary">Apple විලාසයට සමාන පාවෙන පහළ තීරුවක් භාවිත කරන්න</string>
-    <string name="settings_enable_glass">දියර වීදුරුව</string>
-    <string name="settings_enable_glass_summary">පාවෙන පහළ තීරුව සඳහා දියර වීදුරු බලපෑම සක්‍රිය කරන්න</string>
     <string name="refresh_pulling">නැවුම් කිරීමට පහළට අදින්න</string>
     <string name="refresh_release">නැවුම් කිරීමට මුදා හරින්න</string>
     <string name="refresh_refresh">නැවුම් කරමින්…</string>

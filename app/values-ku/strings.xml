@@ -264,6 +264,11 @@ Ev çalakî nayê vegerandin.</item>
     <string name="settings_key_color_default">Wekî heyî</string>
     <string name="settings_theme_entry">Mîhengên mijadê</string>
     <string name="settings_theme_entry_summary">Moda mijadê, rengê sereke, şêwaza paletê û bêtir</string>
+    <string name="settings_monet">Monet çalak bike</string>
+    <string name="settings_theme_pure_black">Paşxaneya reş a saf</string>
+    <string name="settings_theme_pure_black_summary">Di moda tarî de paşxaneya reş a saf bi kar bîne</string>
+    <string name="settings_theme_group_interface">Navrû</string>
+    <string name="settings_theme_group_navigation">Gerîn</string>
     <string name="settings_palette_style">Şêwaza paletê</string>
     <string name="settings_palette_style_summary">Algorîtmaya tonê ya ku ji bo afirandina paleta Material 3 tê bikar anîn</string>
     <string name="settings_color_spec">Standarda rengan</string>
@@ -273,9 +278,6 @@ Ev çalakî nayê vegerandin.</item>
     <string name="settings_enable_blur">Mijkirin</string>
     <string name="settings_enable_blur_summary">Bandora mijkirinê ji bo barên jorîn û jêrîn çalak bike</string>
     <string name="settings_floating_bottom_bar">Bara jêrîn a hilawîstî</string>
-    <string name="settings_floating_bottom_bar_summary">Bara jêrîn a hilawîstî bi şêwaza Apple bi kar bîne</string>
-    <string name="settings_enable_glass">Cama şil</string>
-    <string name="settings_enable_glass_summary">Bandora cama şil ji bo bara jêrîn a hilawîstî çalak bike</string>
     <string name="refresh_pulling">Ji bo nûvekirinê ber bi jêr bikişîne</string>
     <string name="refresh_release">Ji bo nûvekirinê berde</string>
     <string name="refresh_refresh">Tê nûvekirin…</string>

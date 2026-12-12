@@ -268,6 +268,11 @@ Această operațiune nu poate fi anulată.</item>
     <string name="settings_key_color_default">Implicit</string>
     <string name="settings_theme_entry">Setări temă</string>
     <string name="settings_theme_entry_summary">Modul temei, culoarea de accent, stilul paletei și altele</string>
+    <string name="settings_monet">Activează Monet</string>
+    <string name="settings_theme_pure_black">Fundal negru pur</string>
+    <string name="settings_theme_pure_black_summary">Folosește un fundal negru pur în modul întunecat</string>
+    <string name="settings_theme_group_interface">Interfață</string>
+    <string name="settings_theme_group_navigation">Navigare</string>
     <string name="settings_palette_style">Stilul paletei</string>
     <string name="settings_palette_style_summary">Algoritmul tonal folosit pentru a genera paleta Material 3</string>
     <string name="settings_color_spec">Specificația culorilor</string>
@@ -277,9 +282,6 @@ Această operațiune nu poate fi anulată.</item>
     <string name="settings_enable_blur">Estompare</string>
     <string name="settings_enable_blur_summary">Activați efectul de estompare pentru barele de sus și de jos</string>
     <string name="settings_floating_bottom_bar">Bară inferioară flotantă</string>
-    <string name="settings_floating_bottom_bar_summary">Folosiți o bară inferioară flotantă în stil Apple</string>
-    <string name="settings_enable_glass">Sticlă lichidă</string>
-    <string name="settings_enable_glass_summary">Activați efectul de sticlă lichidă pentru bara inferioară flotantă</string>
     <string name="refresh_pulling">Trage în jos pentru a reîmprospăta</string>
     <string name="refresh_release">Eliberează pentru a reîmprospăta</string>
     <string name="refresh_refresh">Se reîmprospătează…</string>

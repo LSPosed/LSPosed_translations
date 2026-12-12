@@ -267,6 +267,11 @@
     <string name="settings_key_color_default">默认</string>
     <string name="settings_theme_entry">主题设置</string>
     <string name="settings_theme_entry_summary">主题模式、强调色、调色板风格等</string>
+    <string name="settings_monet">启用 Monet 颜色</string>
+    <string name="settings_theme_pure_black">纯黑背景</string>
+    <string name="settings_theme_pure_black_summary">深色模式下使用纯黑背景</string>
+    <string name="settings_theme_group_interface">界面</string>
+    <string name="settings_theme_group_navigation">导航</string>
     <string name="settings_palette_style">调色板风格</string>
     <string name="settings_palette_style_summary">用于推导 Material 3 调色板的色调算法</string>
     <string name="settings_color_spec">色彩规范</string>
@@ -276,9 +281,6 @@
     <string name="settings_enable_blur">模糊</string>
     <string name="settings_enable_blur_summary">启用顶栏和底栏的模糊效果</string>
     <string name="settings_floating_bottom_bar">悬浮底栏</string>
-    <string name="settings_floating_bottom_bar_summary">使用类 Apple 风格的悬浮底栏</string>
-    <string name="settings_enable_glass">液态玻璃</string>
-    <string name="settings_enable_glass_summary">启用悬浮底栏的液态玻璃效果</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">下拉刷新</string>

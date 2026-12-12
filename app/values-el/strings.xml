@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">Προεπιλογή</string>
     <string name="settings_theme_entry">Ρυθμίσεις θέματος</string>
     <string name="settings_theme_entry_summary">Λειτουργία θέματος, χρώμα έμφασης, στυλ παλέτας και άλλα</string>
+    <string name="settings_monet">Ενεργοποίηση Monet</string>
+    <string name="settings_theme_pure_black">Απόλυτα μαύρο φόντο</string>
+    <string name="settings_theme_pure_black_summary">Χρήση απόλυτα μαύρου φόντου στη σκοτεινή λειτουργία</string>
+    <string name="settings_theme_group_interface">Διεπαφή</string>
+    <string name="settings_theme_group_navigation">Πλοήγηση</string>
     <string name="settings_palette_style">Στυλ παλέτας</string>
     <string name="settings_palette_style_summary">Αλγόριθμος τονικότητας που χρησιμοποιείται για την παραγωγή της παλέτας Material 3</string>
     <string name="settings_color_spec">Προδιαγραφή χρώματος</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">Θόλωση</string>
     <string name="settings_enable_blur_summary">Ενεργοποίηση εφέ θόλωσης για τις επάνω και κάτω γραμμές</string>
     <string name="settings_floating_bottom_bar">Αιωρούμενη κάτω γραμμή</string>
-    <string name="settings_floating_bottom_bar_summary">Χρήση αιωρούμενης κάτω γραμμής σε στυλ Apple</string>
-    <string name="settings_enable_glass">Υγρό γυαλί</string>
-    <string name="settings_enable_glass_summary">Ενεργοποίηση του εφέ υγρού γυαλιού για την αιωρούμενη κάτω γραμμή</string>
     <string name="refresh_pulling">Σύρετε προς τα κάτω για ανανέωση</string>
     <string name="refresh_release">Αφήστε για ανανέωση</string>
     <string name="refresh_refresh">Ανανέωση…</string>

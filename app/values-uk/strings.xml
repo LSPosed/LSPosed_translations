@@ -272,6 +272,11 @@
     <string name="settings_key_color_default">За умовчанням</string>
     <string name="settings_theme_entry">Налаштування теми</string>
     <string name="settings_theme_entry_summary">Режим теми, акцентний колір, стиль палітри тощо</string>
+    <string name="settings_monet">Увімкнути Monet</string>
+    <string name="settings_theme_pure_black">Чисто чорне тло</string>
+    <string name="settings_theme_pure_black_summary">Використовувати чисто чорне тло в темному режимі</string>
+    <string name="settings_theme_group_interface">Інтерфейс</string>
+    <string name="settings_theme_group_navigation">Навігація</string>
     <string name="settings_palette_style">Стиль палітри</string>
     <string name="settings_palette_style_summary">Тональний алгоритм, який використовується для побудови палітри Material 3</string>
     <string name="settings_color_spec">Специфікація кольору</string>
@@ -281,9 +286,6 @@
     <string name="settings_enable_blur">Розмиття</string>
     <string name="settings_enable_blur_summary">Увімкнути ефект розмиття для верхньої та нижньої панелей</string>
     <string name="settings_floating_bottom_bar">Плаваюча нижня панель</string>
-    <string name="settings_floating_bottom_bar_summary">Використовувати плаваючу нижню панель у стилі Apple</string>
-    <string name="settings_enable_glass">Рідке скло</string>
-    <string name="settings_enable_glass_summary">Увімкнути ефект рідкого скла для плаваючої нижньої панелі</string>
     <string name="refresh_pulling">Потягніть униз для оновлення</string>
     <string name="refresh_release">Відпустіть для оновлення</string>
     <string name="refresh_refresh">Оновлення…</string>

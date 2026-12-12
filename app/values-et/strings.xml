@@ -264,6 +264,11 @@ Seda toimingut ei saa tagasi võtta.</item>
     <string name="settings_key_color_default">Vaikimisi</string>
     <string name="settings_theme_entry">Teemaseaded</string>
     <string name="settings_theme_entry_summary">Teemarežiim, aktsentvärv, paleti stiil ja palju muud</string>
+    <string name="settings_monet">Luba Monet</string>
+    <string name="settings_theme_pure_black">Täiesti must taust</string>
+    <string name="settings_theme_pure_black_summary">Kasuta tumedas režiimis täiesti musta tausta</string>
+    <string name="settings_theme_group_interface">Kasutajaliides</string>
+    <string name="settings_theme_group_navigation">Navigeerimine</string>
     <string name="settings_palette_style">Paleti stiil</string>
     <string name="settings_palette_style_summary">Toonialgoritm, mida kasutatakse Material 3 paleti tuletamiseks</string>
     <string name="settings_color_spec">Värvispetsifikatsioon</string>
@@ -273,9 +278,6 @@ Seda toimingut ei saa tagasi võtta.</item>
     <string name="settings_enable_blur">Hägustus</string>
     <string name="settings_enable_blur_summary">Lubage ülemise ja alumise riba hägustusefekt</string>
     <string name="settings_floating_bottom_bar">Hõljuv alariba</string>
-    <string name="settings_floating_bottom_bar_summary">Kasutage Apple\'i-laadset hõljuvat alariba</string>
-    <string name="settings_enable_glass">Vedel klaas</string>
-    <string name="settings_enable_glass_summary">Lubage hõljuva alariba vedelklaasiefekt</string>
     <string name="refresh_pulling">Värskendamiseks tõmmake alla</string>
     <string name="refresh_release">Värskendamiseks vabastage</string>
     <string name="refresh_refresh">Värskendamine…</string>

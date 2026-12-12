@@ -272,6 +272,11 @@ Túto operáciu nie je možné vrátiť.</item>
     <string name="settings_key_color_default">Predvolená</string>
     <string name="settings_theme_entry">Nastavenia témy</string>
     <string name="settings_theme_entry_summary">Režim témy, farba zvýraznenia, štýl palety a ďalšie</string>
+    <string name="settings_monet">Povoliť Monet</string>
+    <string name="settings_theme_pure_black">Čisto čierne pozadie</string>
+    <string name="settings_theme_pure_black_summary">Použiť čisto čierne pozadie v tmavom režime</string>
+    <string name="settings_theme_group_interface">Rozhranie</string>
+    <string name="settings_theme_group_navigation">Navigácia</string>
     <string name="settings_palette_style">Štýl palety</string>
     <string name="settings_palette_style_summary">Tónový algoritmus použitý na odvodenie palety Material 3</string>
     <string name="settings_color_spec">Špecifikácia farieb</string>
@@ -281,9 +286,6 @@ Túto operáciu nie je možné vrátiť.</item>
     <string name="settings_enable_blur">Rozmazanie</string>
     <string name="settings_enable_blur_summary">Povoliť efekt rozmazania pre hornú a dolnú lištu</string>
     <string name="settings_floating_bottom_bar">Plávajúca dolná lišta</string>
-    <string name="settings_floating_bottom_bar_summary">Použiť plávajúcu dolnú lištu v štýle Apple</string>
-    <string name="settings_enable_glass">Tekuté sklo</string>
-    <string name="settings_enable_glass_summary">Povoliť efekt tekutého skla pre plávajúcu dolnú lištu</string>
     <string name="refresh_pulling">Potiahnutím nadol obnovíte</string>
     <string name="refresh_release">Pustite na obnovenie</string>
     <string name="refresh_refresh">Obnovuje sa…</string>

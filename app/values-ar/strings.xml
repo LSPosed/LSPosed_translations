@@ -287,6 +287,11 @@
     <string name="settings_key_color_default">افتراضي</string>
     <string name="settings_theme_entry">إعدادات السمة</string>
     <string name="settings_theme_entry_summary">وضع السمة ولون التمييز ونمط لوحة الألوان والمزيد</string>
+    <string name="settings_monet">تفعيل Monet</string>
+    <string name="settings_theme_pure_black">خلفية سوداء خالصة</string>
+    <string name="settings_theme_pure_black_summary">استخدم خلفية سوداء خالصة في الوضع الداكن</string>
+    <string name="settings_theme_group_interface">الواجهة</string>
+    <string name="settings_theme_group_navigation">التنقل</string>
     <string name="settings_palette_style">نمط لوحة الألوان</string>
     <string name="settings_palette_style_summary">الخوارزمية اللونية المستخدمة لاشتقاق لوحة ألوان Material 3</string>
     <string name="settings_color_spec">مواصفات الألوان</string>
@@ -299,9 +304,6 @@
     
     <string name="developer_mode_title">وضع المطوّر</string>
     <string name="developer_mode_summary">السماح بإدارة إعدادات LSPosed والنطاقات باستخدام أداة CLI</string>
-    <string name="settings_floating_bottom_bar_summary">استخدام شريط سفلي عائم بنمط مشابه لـ Apple</string>
-    <string name="settings_enable_glass">الزجاج السائل</string>
-    <string name="settings_enable_glass_summary">تفعيل تأثير الزجاج السائل للشريط السفلي العائم</string>
     <string name="refresh_pulling">اسحب لأسفل للتحديث</string>
     <string name="refresh_release">أفلت للتحديث</string>
     <string name="refresh_refresh">جارٍ التحديث…</string>

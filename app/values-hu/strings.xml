@@ -264,6 +264,11 @@ Ez a művelet nem vonható vissza.</item>
     <string name="settings_key_color_default">Alapértelmezett</string>
     <string name="settings_theme_entry">Témabeállítások</string>
     <string name="settings_theme_entry_summary">Témamód, kiemelőszín, palettastílus és egyebek</string>
+    <string name="settings_monet">Monet engedélyezése</string>
+    <string name="settings_theme_pure_black">Tiszta fekete háttér</string>
+    <string name="settings_theme_pure_black_summary">Tiszta fekete háttér használata sötét módban</string>
+    <string name="settings_theme_group_interface">Felület</string>
+    <string name="settings_theme_group_navigation">Navigáció</string>
     <string name="settings_palette_style">Palettastílus</string>
     <string name="settings_palette_style_summary">A Material 3 paletta származtatásához használt tónusalgoritmus</string>
     <string name="settings_color_spec">Színspecifikáció</string>
@@ -273,9 +278,6 @@ Ez a művelet nem vonható vissza.</item>
     <string name="settings_enable_blur">Elmosás</string>
     <string name="settings_enable_blur_summary">Elmosási effekt engedélyezése a felső és az alsó sávhoz</string>
     <string name="settings_floating_bottom_bar">Lebegő alsó sáv</string>
-    <string name="settings_floating_bottom_bar_summary">Apple-stílusú lebegő alsó sáv használata</string>
-    <string name="settings_enable_glass">Folyékony üveg</string>
-    <string name="settings_enable_glass_summary">Folyékony üveg effekt engedélyezése a lebegő alsó sávhoz</string>
     <string name="refresh_pulling">Húzza le a frissítéshez</string>
     <string name="refresh_release">Engedje el a frissítéshez</string>
     <string name="refresh_refresh">Frissítés…</string>

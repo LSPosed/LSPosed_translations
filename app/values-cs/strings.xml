@@ -272,6 +272,11 @@ Tuto operaci nelze vrátit zpět.</item>
     <string name="settings_key_color_default">Výchozí</string>
     <string name="settings_theme_entry">Nastavení motivu</string>
     <string name="settings_theme_entry_summary">Režim motivu, barva zvýraznění, styl palety a další</string>
+    <string name="settings_monet">Povolit Monet</string>
+    <string name="settings_theme_pure_black">Čistě černé pozadí</string>
+    <string name="settings_theme_pure_black_summary">Použít čistě černé pozadí v tmavém režimu</string>
+    <string name="settings_theme_group_interface">Rozhraní</string>
+    <string name="settings_theme_group_navigation">Navigace</string>
     <string name="settings_palette_style">Styl palety</string>
     <string name="settings_palette_style_summary">Algoritmus pro odvození palety podle Material 3</string>
     <string name="settings_color_spec">Barevná specifikace</string>
@@ -281,9 +286,6 @@ Tuto operaci nelze vrátit zpět.</item>
     <string name="settings_enable_blur">Rozmazání</string>
     <string name="settings_enable_blur_summary">Povolit efekt rozmazání horní a dolní lišty</string>
     <string name="settings_floating_bottom_bar">Plovoucí dolní lišta</string>
-    <string name="settings_floating_bottom_bar_summary">Použít plovoucí dolní lištu ve stylu Apple</string>
-    <string name="settings_enable_glass">Kapalné sklo</string>
-    <string name="settings_enable_glass_summary">Povolit efekt kapalného skla pro plovoucí dolní lištu</string>
     <string name="refresh_pulling">Tažením dolů obnovíte</string>
     <string name="refresh_release">Pusťte pro obnovení</string>
     <string name="refresh_refresh">Obnovování…</string>

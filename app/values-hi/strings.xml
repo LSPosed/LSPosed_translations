@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">डिफ़ॉल्ट</string>
     <string name="settings_theme_entry">थीम सेटिंग</string>
     <string name="settings_theme_entry_summary">थीम मोड, एक्सेंट रंग, पैलेट शैली और बहुत कुछ</string>
+    <string name="settings_monet">Monet चालू करें</string>
+    <string name="settings_theme_pure_black">पूरी तरह काली पृष्ठभूमि</string>
+    <string name="settings_theme_pure_black_summary">डार्क मोड में पूरी तरह काली पृष्ठभूमि इस्तेमाल करें</string>
+    <string name="settings_theme_group_interface">इंटरफ़ेस</string>
+    <string name="settings_theme_group_navigation">नेविगेशन</string>
     <string name="settings_palette_style">पैलेट शैली</string>
     <string name="settings_palette_style_summary">Material 3 पैलेट निकालने के लिए उपयोग किया जाने वाला टोनल एल्गोरिदम</string>
     <string name="settings_color_spec">रंग विनिर्देश</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">धुंधलापन</string>
     <string name="settings_enable_blur_summary">ऊपर और नीचे की पट्टियों के लिए धुंधलापन प्रभाव सक्षम करें</string>
     <string name="settings_floating_bottom_bar">तैरती निचली पट्टी</string>
-    <string name="settings_floating_bottom_bar_summary">Apple जैसी शैली की तैरती निचली पट्टी का उपयोग करें</string>
-    <string name="settings_enable_glass">तरल काँच</string>
-    <string name="settings_enable_glass_summary">तैरती निचली पट्टी के लिए तरल काँच प्रभाव सक्षम करें</string>
     <string name="refresh_pulling">रीफ़्रेश करने के लिए नीचे खींचें</string>
     <string name="refresh_release">रीफ़्रेश करने के लिए छोड़ें</string>
     <string name="refresh_refresh">रीफ़्रेश किया जा रहा है…</string>

@@ -272,6 +272,11 @@
     <string name="settings_key_color_default">Numatytoji</string>
     <string name="settings_theme_entry">Temos nustatymai</string>
     <string name="settings_theme_entry_summary">Temos režimas, akcento spalva, paletės stilius ir kt.</string>
+    <string name="settings_monet">Įjungti Monet</string>
+    <string name="settings_theme_pure_black">Visiškai juodas fonas</string>
+    <string name="settings_theme_pure_black_summary">Naudoti visiškai juodą foną tamsiuoju režimu</string>
+    <string name="settings_theme_group_interface">Sąsaja</string>
+    <string name="settings_theme_group_navigation">Naršymas</string>
     <string name="settings_palette_style">Paletės stilius</string>
     <string name="settings_palette_style_summary">Tonų algoritmas, naudojamas Material 3 paletei išvesti</string>
     <string name="settings_color_spec">Spalvų specifikacija</string>
@@ -281,9 +286,6 @@
     <string name="settings_enable_blur">Suliejimas</string>
     <string name="settings_enable_blur_summary">Įgalinti viršutinės ir apatinės juostų suliejimo efektą</string>
     <string name="settings_floating_bottom_bar">Plaukiojanti apatinė juosta</string>
-    <string name="settings_floating_bottom_bar_summary">Naudoti Apple stiliaus plaukiojančią apatinę juostą</string>
-    <string name="settings_enable_glass">Skystas stiklas</string>
-    <string name="settings_enable_glass_summary">Įgalinti plaukiojančios apatinės juostos skysto stiklo efektą</string>
     <string name="refresh_pulling">Patraukite žemyn, kad atnaujintumėte</string>
     <string name="refresh_release">Atleiskite, kad atnaujintumėte</string>
     <string name="refresh_refresh">Atnaujinama…</string>

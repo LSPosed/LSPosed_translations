@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">По подразбиране</string>
     <string name="settings_theme_entry">Настройки на темата</string>
     <string name="settings_theme_entry_summary">Режим на темата, цвят на акцента, стил на палитрата и още</string>
+    <string name="settings_monet">Активиране на Monet</string>
+    <string name="settings_theme_pure_black">Чисто черен фон</string>
+    <string name="settings_theme_pure_black_summary">Използване на чисто черен фон в тъмен режим</string>
+    <string name="settings_theme_group_interface">Интерфейс</string>
+    <string name="settings_theme_group_navigation">Навигация</string>
     <string name="settings_palette_style">Стил на палитрата</string>
     <string name="settings_palette_style_summary">Тонален алгоритъм, използван за извличане на палитрата Material 3</string>
     <string name="settings_color_spec">Цветова спецификация</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">Замъгляване</string>
     <string name="settings_enable_blur_summary">Разрешаване на ефект на замъгляване за горната и долната лента</string>
     <string name="settings_floating_bottom_bar">Плаваща долна лента</string>
-    <string name="settings_floating_bottom_bar_summary">Използване на плаваща долна лента в стил Apple</string>
-    <string name="settings_enable_glass">Течно стъкло</string>
-    <string name="settings_enable_glass_summary">Разрешаване на ефекта „течно стъкло“ за плаващата долна лента</string>
     <string name="refresh_pulling">Издърпайте надолу за опресняване</string>
     <string name="refresh_release">Отпуснете за опресняване</string>
     <string name="refresh_refresh">Опресняване…</string>

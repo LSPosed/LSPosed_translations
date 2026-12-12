@@ -263,6 +263,11 @@
 <string name="settings_key_color_default">كۆڭۈلدىكى</string>
 <string name="settings_theme_entry">تېما تەڭشەكلىرى</string>
 <string name="settings_theme_entry_summary">تېما ھالىتى، تەكىت رەڭگى، رەڭ تاختىسى ئۇسلۇبى ۋە باشقىلار</string>
+<string name="settings_monet">Monet نى قوزغات</string>
+<string name="settings_theme_pure_black">ساپ قارا تەگلىك</string>
+<string name="settings_theme_pure_black_summary">قاراڭغۇ ھالەتتە ساپ قارا تەگلىك ئىشلەت</string>
+<string name="settings_theme_group_interface">كۆرۈنمە يۈز</string>
+<string name="settings_theme_group_navigation">يولباشچى</string>
 <string name="settings_palette_style">رەڭ تاختىسى ئۇسلۇبى</string>
 <string name="settings_palette_style_summary">Material 3 رەڭ تاختىسىنى ھاسىل قىلىشتا ئىشلىتىلىدىغان تون ئالگورىتمى</string>
 <string name="settings_color_spec">رەڭ بەلگىلىمىسى</string>
@@ -272,9 +277,6 @@
 <string name="settings_enable_blur">لەيلىمە</string>
 <string name="settings_enable_blur_summary">ئۈستۈنكى ۋە ئاستىنقى بالداقلارغا لەيلىمە ئۈنۈمىنى ئەمەللەشتۈرۈش</string>
 <string name="settings_floating_bottom_bar">ئۈزگۈچى ئاستىنقى بالداق</string>
-<string name="settings_floating_bottom_bar_summary">Apple ئۇسلۇبىدىكى ئۈزگۈچى ئاستىنقى بالداقنى ئىشلىتىش</string>
-<string name="settings_enable_glass">سۇيۇق ئەينەك</string>
-<string name="settings_enable_glass_summary">ئۈزگۈچى ئاستىنقى بالداققا سۇيۇق ئەينەك ئۈنۈمىنى ئەمەللەشتۈرۈش</string>
 <!--  Refresh  -->
 <string name="refresh_pulling">يېڭىلاش ئۈچۈن تۆۋەنگە تارتىڭ</string>
 <string name="refresh_release">يېڭىلاش ئۈچۈن قويۇپ بېرىڭ</string>

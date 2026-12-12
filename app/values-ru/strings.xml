@@ -280,6 +280,11 @@
     <string name="settings_key_color_default">По умолчанию</string>
     <string name="settings_theme_entry">Настройки темы</string>
     <string name="settings_theme_entry_summary">Режим темы, акцентный цвет, стиль палитры и многое другое.</string>
+    <string name="settings_monet">Включить Monet</string>
+    <string name="settings_theme_pure_black">Чисто чёрный фон</string>
+    <string name="settings_theme_pure_black_summary">Использовать чисто чёрный фон в тёмном режиме</string>
+    <string name="settings_theme_group_interface">Интерфейс</string>
+    <string name="settings_theme_group_navigation">Навигация</string>
     <string name="settings_palette_style">Стиль палитры</string>
     <string name="settings_palette_style_summary">Тональный алгоритм, использованный для создания палитры Material 3.</string>
     <string name="settings_color_spec">Спецификация цвета</string>
@@ -289,9 +294,6 @@
     <string name="settings_enable_blur">Размытие</string>
     <string name="settings_enable_blur_summary">Включить эффект размытия для верхней и нижней панелей</string>
     <string name="settings_floating_bottom_bar">Плавающая нижняя панель</string>
-    <string name="settings_floating_bottom_bar_summary">Использовать стиль плавающей нижней панели как в iOS</string>
-    <string name="settings_enable_glass">Жидкое стекло</string>
-    <string name="settings_enable_glass_summary">Включить эффект жидкого стекла для плавающей нижней панели</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">Потяните вниз для обновления</string>

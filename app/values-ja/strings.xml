@@ -272,6 +272,11 @@
     <string name="settings_key_color_default">デフォルト</string>
     <string name="settings_theme_entry">テーマ設定</string>
     <string name="settings_theme_entry_summary">テーマモード、アクセントカラー、パレットスタイルなどをカスタマイズします</string>
+    <string name="settings_monet">Monet を有効にする</string>
+    <string name="settings_theme_pure_black">純黒の背景</string>
+    <string name="settings_theme_pure_black_summary">ダークモードで純黒の背景を使用する</string>
+    <string name="settings_theme_group_interface">インターフェース</string>
+    <string name="settings_theme_group_navigation">ナビゲーション</string>
     <string name="settings_palette_style">パレットスタイル</string>
     <string name="settings_palette_style_summary">Material 3 のカラーパレットを生成するための色調アルゴリズム</string>
     <string name="settings_color_spec">カラー仕様</string>
@@ -281,9 +286,6 @@
     <string name="settings_enable_blur">ぼかし</string>
     <string name="settings_enable_blur_summary">トップバーとボトムバーのぼかし効果を有効化します</string>
     <string name="settings_floating_bottom_bar">フローティングボトムバー</string>
-    <string name="settings_floating_bottom_bar_summary">Apple 風のフローティングボトムバーを使用します</string>
-    <string name="settings_enable_glass">Liquid Glass</string>
-    <string name="settings_enable_glass_summary">フローティングボトムバーの Liquid Glass 効果を有効化します</string>
 
     <!-- Refresh -->
     <string name="refresh_pulling">下にスワイプして更新</string>

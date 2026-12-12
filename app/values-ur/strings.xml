@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">ڈیفالٹ</string>
     <string name="settings_theme_entry">تھیم کی ترتیبات</string>
     <string name="settings_theme_entry_summary">تھیم موڈ، نمایاں رنگ، پیلیٹ اسٹائل اور مزید</string>
+    <string name="settings_monet">Monet فعال کریں</string>
+    <string name="settings_theme_pure_black">خالص سیاہ پس منظر</string>
+    <string name="settings_theme_pure_black_summary">ڈارک موڈ میں خالص سیاہ پس منظر استعمال کریں</string>
+    <string name="settings_theme_group_interface">انٹرفیس</string>
+    <string name="settings_theme_group_navigation">نیویگیشن</string>
     <string name="settings_palette_style">پیلیٹ اسٹائل</string>
     <string name="settings_palette_style_summary">Material 3 پیلیٹ اخذ کرنے کے لیے استعمال ہونے والا ٹونل الگورتھم</string>
     <string name="settings_color_spec">رنگ کی تصریح</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">دھندلاپن</string>
     <string name="settings_enable_blur_summary">اوپر اور نیچے کی بارز کے لیے دھندلاپن کا اثر فعال کریں</string>
     <string name="settings_floating_bottom_bar">فلوٹنگ باٹم بار</string>
-    <string name="settings_floating_bottom_bar_summary">Apple جیسے انداز کا فلوٹنگ باٹم بار استعمال کریں</string>
-    <string name="settings_enable_glass">لیکوئڈ گلاس</string>
-    <string name="settings_enable_glass_summary">فلوٹنگ باٹم بار کے لیے لیکوئڈ گلاس اثر فعال کریں</string>
     <string name="refresh_pulling">ریفریش کرنے کے لیے نیچے کھینچیں</string>
     <string name="refresh_release">ریفریش کرنے کے لیے چھوڑ دیں</string>
     <string name="refresh_refresh">ریفریش ہو رہا ہے…</string>

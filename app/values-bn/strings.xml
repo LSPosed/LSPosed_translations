@@ -264,6 +264,11 @@
     <string name="settings_key_color_default">ডিফল্ট</string>
     <string name="settings_theme_entry">থিম সেটিংস</string>
     <string name="settings_theme_entry_summary">থিম মোড, অ্যাকসেন্ট রঙ, প্যালেট স্টাইল এবং আরও</string>
+    <string name="settings_monet">Monet চালু করুন</string>
+    <string name="settings_theme_pure_black">খাঁটি কালো পটভূমি</string>
+    <string name="settings_theme_pure_black_summary">ডার্ক মোডে খাঁটি কালো পটভূমি ব্যবহার করুন</string>
+    <string name="settings_theme_group_interface">ইন্টারফেস</string>
+    <string name="settings_theme_group_navigation">নেভিগেশন</string>
     <string name="settings_palette_style">প্যালেট স্টাইল</string>
     <string name="settings_palette_style_summary">Material 3 প্যালেট তৈরি করতে ব্যবহৃত টোনাল অ্যালগরিদম</string>
     <string name="settings_color_spec">রঙের স্পেক</string>
@@ -273,9 +278,6 @@
     <string name="settings_enable_blur">ব্লার</string>
     <string name="settings_enable_blur_summary">উপরের ও নিচের বারের জন্য ব্লার প্রভাব সক্ষম করুন</string>
     <string name="settings_floating_bottom_bar">ভাসমান নিচের বার</string>
-    <string name="settings_floating_bottom_bar_summary">Apple-এর মতো স্টাইলের ভাসমান নিচের বার ব্যবহার করুন</string>
-    <string name="settings_enable_glass">লিকুইড গ্লাস</string>
-    <string name="settings_enable_glass_summary">ভাসমান নিচের বারের জন্য লিকুইড গ্লাস প্রভাব সক্ষম করুন</string>
     <string name="refresh_pulling">রিফ্রেশ করতে নিচে টানুন</string>
     <string name="refresh_release">রিফ্রেশ করতে ছেড়ে দিন</string>
     <string name="refresh_refresh">রিফ্রেশ করা হচ্ছে…</string>
