@@ -7,11 +7,8 @@
     <string name="Settings">Asetukset</string>
     <string name="About">Tietoja</string>
     <string name="module_repo">Versiovarasto</string>
-    <string name="about_send_bug_report">Lähetä virheraportti</string>
-    <string name="bug_report_message">Kuvaile ongelma lyhyesti</string>
-    <string name="bug_report_exporting_logs">Viedään lokeja…</string>
+    <string name="about_visit_github">Siirry GitHub-sivulle</string>
     <string name="about_join_telegram">Liity Telegram-kanavalle</string>
-    <string name="email_address_copied">Sähköpostiosoite kopioitu</string>
     <string name="translators">null</string>
     <string name="not_installed">Ei asennettu</string>
     <string name="not_install_summary">LSPosediä ei ole asennettu</string>

@@ -7,11 +7,8 @@
     <string name="Settings">Configuración</string>
     <string name="About">Acerca de</string>
     <string name="module_repo">Repositorio</string>
-    <string name="about_send_bug_report">Enviar informe de error</string>
-    <string name="bug_report_message">Describa brevemente el problema</string>
-    <string name="bug_report_exporting_logs">Exportando registros…</string>
+    <string name="about_visit_github">Visitar la página de GitHub</string>
     <string name="about_join_telegram">Unirse al canal de Telegram</string>
-    <string name="email_address_copied">Dirección de correo copiada</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">squaredDot, hxreborn</string>
     <string name="not_installed">No instalado</string>
     <string name="not_install_summary">LSPosed no está instalado</string>

@@ -7,11 +7,8 @@
     <string name="Settings">Nastavení</string>
     <string name="About">O aplikaci</string>
     <string name="module_repo">Repozitář</string>
-    <string name="about_send_bug_report">Odeslat hlášení o chybě</string>
-    <string name="bug_report_message">Stručně popište problém</string>
-    <string name="bug_report_exporting_logs">Export protokolů…</string>
+    <string name="about_visit_github">Navštívit stránku na GitHubu</string>
     <string name="about_join_telegram">Připojit se ke kanálu Telegram</string>
-    <string name="email_address_copied">E-mailová adresa zkopírována</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">https://www.instagram.com/kasi33/</string>
     <string name="not_installed">Není nainstalováno</string>
     <string name="not_install_summary">LSPosed není nainstalován</string>

@@ -7,11 +7,8 @@
     <string name="Settings">Налады</string> 
     <string name="About">Аб праекце</string> 
     <string name="module_repo">Рэпазітар</string> 
-    <string name="about_send_bug_report">Адправіць справаздачу аб памылцы</string>  
-    <string name="bug_report_message">Коратка апішыце праблему</string>
-    <string name="bug_report_exporting_logs">Экспарт журналаў…</string>
+    <string name="about_visit_github">Наведаць старонку GitHub</string>
     <string name="about_join_telegram">Далучыцца да канала Telegram</string>
-    <string name="email_address_copied">Адрас электроннай пошты скапіраваны</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">null</string>
 
     <string name="not_installed">Не ўсталяваны</string>

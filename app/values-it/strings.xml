@@ -7,11 +7,8 @@
     <string name="Settings">Impostazioni</string>
     <string name="About">Informazioni</string>
     <string name="module_repo">Repository</string>
-    <string name="about_send_bug_report">Invia segnalazione di bug</string>
-    <string name="bug_report_message">Descrivi brevemente il problema</string>
-    <string name="bug_report_exporting_logs">Esportazione dei log…</string>
+    <string name="about_visit_github">Visita la pagina GitHub</string>
     <string name="about_join_telegram">Unisciti al canale Telegram</string>
-    <string name="email_address_copied">Indirizzo email copiato</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">alex193a, Fs00, xDonatello</string>
     <string name="not_installed">Non installato</string>
     <string name="not_install_summary">LSPosed non è installato</string>

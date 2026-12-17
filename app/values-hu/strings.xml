@@ -7,11 +7,8 @@
     <string name="Settings">Beállítások</string>
     <string name="About">Névjegy</string>
     <string name="module_repo">Tároló</string>
-    <string name="about_send_bug_report">Hibajelentés küldése</string>
-    <string name="bug_report_message">Röviden írja le a problémát</string>
-    <string name="bug_report_exporting_logs">Naplók exportálása…</string>
+    <string name="about_visit_github">GitHub-oldal megnyitása</string>
     <string name="about_join_telegram">Csatlakozás a Telegram-csatornához</string>
-    <string name="email_address_copied">E-mail-cím másolva</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">عبدو المكحل, Balázs Juhász, Krisztián Molnár</string>
     <string name="not_installed">Nincs telepítve</string>
     <string name="not_install_summary">Az LSPosed nincs telepítve</string>

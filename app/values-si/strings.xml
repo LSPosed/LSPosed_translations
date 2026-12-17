@@ -7,11 +7,8 @@
     <string name="Settings">සැකසීම්</string>
     <string name="About">මේ ගැන</string>
     <string name="module_repo">ගබඩාව</string>
-    <string name="about_send_bug_report">දෝෂ වාර්තාව යවන්න</string>
-    <string name="bug_report_message">ගැටලුව කෙටියෙන් විස්තර කරන්න</string>
-    <string name="bug_report_exporting_logs">ලොග් අපනයනය කරමින්…</string>
+    <string name="about_visit_github">GitHub පිටුවට පිවිසෙන්න</string>
     <string name="about_join_telegram">Telegram නාලිකාවට එක්වන්න</string>
-    <string name="email_address_copied">විද්‍යුත් තැපැල් ලිපිනය පිටපත් කර ඇත</string>
     <string name="translators">null</string>
     <string name="not_installed">ස්ථාපනය කර නැත</string>
     <string name="not_install_summary">LSPosed ස්ථාපනය කර නැත</string>

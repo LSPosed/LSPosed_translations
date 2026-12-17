@@ -7,11 +7,8 @@
     <string name="Settings">Innstillinger</string>
     <string name="About">Om</string>
     <string name="module_repo">Kodelager</string>
-    <string name="about_send_bug_report">Send feilrapport</string>
-    <string name="bug_report_message">Beskriv problemet kort</string>
-    <string name="bug_report_exporting_logs">Eksporterer logger…</string>
+    <string name="about_visit_github">Besøk GitHub-siden</string>
     <string name="about_join_telegram">Bli med i Telegram-kanalen</string>
-    <string name="email_address_copied">E-postadressen er kopiert</string>
     <string name="translators">null</string>
     <string name="not_installed">Ikke installert</string>
     <string name="not_install_summary">LSPosed er ikke installert</string>

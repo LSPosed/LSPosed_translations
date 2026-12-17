@@ -7,11 +7,8 @@
     <string name="Settings">Nustatymai</string>
     <string name="About">Apie</string>
     <string name="module_repo">Saugykla</string>
-    <string name="about_send_bug_report">Siųsti klaidų ataskaitą</string>
-    <string name="bug_report_message">Trumpai aprašykite problemą</string>
-    <string name="bug_report_exporting_logs">Eksportuojami žurnalai…</string>
+    <string name="about_visit_github">Atverti „GitHub“ puslapį</string>
     <string name="about_join_telegram">Prisijungti prie Telegram kanalo</string>
-    <string name="email_address_copied">El. pašto adresas nukopijuotas</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Ace Miller, im sorry</string>
     <string name="not_installed">Neįdiegta</string>
     <string name="not_install_summary">LSPosed nėra įdiegta</string>

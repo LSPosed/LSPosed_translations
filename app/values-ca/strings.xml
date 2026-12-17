@@ -7,11 +7,8 @@
     <string name="Settings">Configuració</string>
     <string name="About">Sobre</string>
     <string name="module_repo">Repositori</string>
-    <string name="about_send_bug_report">Envia un informe d\'error</string>
-    <string name="bug_report_message">Descriu breument el problema</string>
-    <string name="bug_report_exporting_logs">S\'estan exportant els registres…</string>
+    <string name="about_visit_github">Visita la pàgina de GitHub</string>
     <string name="about_join_telegram">Uneix-te al canal de Telegram</string>
-    <string name="email_address_copied">Adreça electrònica copiada</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Frederic Blay,  Ghost Face, Yannick Kamin</string>
     <string name="not_installed">No instalat</string>
     <string name="not_install_summary">LSPosed no està instal·lat</string>

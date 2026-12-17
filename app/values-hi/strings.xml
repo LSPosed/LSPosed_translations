@@ -7,11 +7,8 @@
     <string name="Settings">सेटिंग्स</string>
     <string name="About">इसके बारे में</string>
     <string name="module_repo">रिपोज़िटरी</string>
-    <string name="about_send_bug_report">बग रिपोर्ट भेजें</string>
-    <string name="bug_report_message">समस्या का संक्षेप में वर्णन करें</string>
-    <string name="bug_report_exporting_logs">लॉग निर्यात किए जा रहे हैं…</string>
+    <string name="about_visit_github">GitHub पेज पर जाएँ</string>
     <string name="about_join_telegram">Telegram चैनल से जुड़ें</string>
-    <string name="email_address_copied">ईमेल पता कॉपी किया गया</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Ahmad Shaikh</string>
     <string name="not_installed">स्थापित नहीं है</string>
     <string name="not_install_summary">LSPosed स्थापित नहीं है</string>

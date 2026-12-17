@@ -7,11 +7,8 @@
     <string name="Settings">설정</string>
     <string name="About">정보</string>
     <string name="module_repo">저장소</string>
-    <string name="about_send_bug_report">버그 신고 보내기</string>
-    <string name="bug_report_message">문제를 간단히 설명해 주세요</string>
-    <string name="bug_report_exporting_logs">로그 내보내는 중…</string>
+    <string name="about_visit_github">GitHub 페이지 방문</string>
     <string name="about_join_telegram">Telegram 채널 가입</string>
-    <string name="email_address_copied">이메일 주소가 복사되었습니다</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">naijun0403, green1052</string>
 
     <string name="not_installed">설치되지 않음</string>

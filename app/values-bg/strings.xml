@@ -7,11 +7,8 @@
     <string name="Settings">Настройки</string>
     <string name="About">За нас</string>
     <string name="module_repo">Хранилище</string>
-    <string name="about_send_bug_report">Изпращане на доклад за грешка</string>
-    <string name="bug_report_message">Накратко опишете проблема</string>
-    <string name="bug_report_exporting_logs">Експортиране на дневници…</string>
+    <string name="about_visit_github">Посетете страницата в GitHub</string>
     <string name="about_join_telegram">Присъединяване към канала в Telegram</string>
-    <string name="email_address_copied">Адресът на електронната поща е копиран</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">невалидно</string>
     <string name="not_installed">Не е инсталиран</string>
     <string name="not_install_summary">LSPosed не е инсталиран</string>

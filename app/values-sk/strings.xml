@@ -7,11 +7,8 @@
     <string name="Settings">Nastavenia</string>
     <string name="About">O aplikácii</string>
     <string name="module_repo">Úložisko</string>
-    <string name="about_send_bug_report">Odoslať hlásenie o chybe</string>
-    <string name="bug_report_message">Stručne opíšte problém</string>
-    <string name="bug_report_exporting_logs">Exportujú sa protokoly…</string>
+    <string name="about_visit_github">Navštíviť stránku na GitHube</string>
     <string name="about_join_telegram">Pripojte sa ku kanálu Telegram</string>
-    <string name="email_address_copied">E-mailová adresa bola skopírovaná</string>
     <string name="translators">null</string>
     <string name="not_installed">Nenainštalované</string>
     <string name="not_install_summary">LSPosed nie je nainštalovaný</string>

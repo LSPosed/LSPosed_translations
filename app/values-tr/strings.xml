@@ -7,11 +7,8 @@
     <string name="Settings">Ayarlar</string>
     <string name="About">Hakkında</string>
     <string name="module_repo">Depo</string>
-    <string name="about_send_bug_report">Hata raporu gönder</string>
-    <string name="bug_report_message">Sorunu kısaca açıklayın</string>
-    <string name="bug_report_exporting_logs">Günlükler dışa aktarılıyor…</string>
+    <string name="about_visit_github">GitHub sayfasını ziyaret et</string>
     <string name="about_join_telegram">Telegram kanalına katıl</string>
-    <string name="email_address_copied">E-posta adresi kopyalandı</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Burak DEMİR, Bedircan AYAYDIN, Furkan KARCIOĞLU, Ahmet AÇIKGÖZ, Sir-C</string>
     
     <string name="not_installed">Yüklü değil</string>

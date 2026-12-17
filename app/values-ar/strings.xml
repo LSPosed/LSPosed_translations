@@ -6,11 +6,8 @@
     <string name="Settings">الإعدادات</string>
     <string name="About">حول التطبيق</string>
     <string name="module_repo">مخزن الإضافات</string>
-    <string name="about_send_bug_report">إرسال تقرير خطأ</string>
-    <string name="bug_report_message">صِف المشكلة بإيجاز</string>
-    <string name="bug_report_exporting_logs">جارٍ تصدير السجلات…</string>
+    <string name="about_visit_github">زيارة صفحة GitHub</string>
     <string name="about_join_telegram">الانضمام إلى قناة Telegram</string>
-    <string name="email_address_copied">تم نسخ عنوان البريد الإلكتروني</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself."><![CDATA[<b>mast3rz3ro</b> (<a href="https://github.com/mast3rz3ro">Github</a>)<br/><b>ZG089</b> (<a href="https://github.com/ZG089">Github</a>)<br/><b>merbah3266</b> (<a href="https://github.com/merbah3266">Github</a>)]]></string>
     <string name="not_installed">ليس مثبتا</string>
     <string name="not_install_summary">LSPosed ليس مثبتا</string>

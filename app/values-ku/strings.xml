@@ -7,11 +7,8 @@
     <string name="Settings">Mîheng</string>
     <string name="About">Der barê</string>
     <string name="module_repo">Repo</string>
-    <string name="about_send_bug_report">Rapora çewtiyê bişîne</string>
-    <string name="bug_report_message">Pirsgirêkê bi kurtî rave bike</string>
-    <string name="bug_report_exporting_logs">Têketin tên hinardekirin…</string>
+    <string name="about_visit_github">Serdana rûpela GitHub bike</string>
     <string name="about_join_telegram">Tevlî kanala Telegram bibe</string>
-    <string name="email_address_copied">Navnîşana e-nameyê hate kopî kirin</string>
     <string name="translators">null</string>
     <string name="not_installed">Ne hatiye sazkirin</string>
     <string name="not_install_summary">LSPosed nehatiye sazkirin</string>

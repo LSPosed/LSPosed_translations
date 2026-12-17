@@ -7,11 +7,8 @@
     <string name="Settings">সেটিংস</string>
     <string name="About">সম্পর্কে</string>
     <string name="module_repo">ভান্ডার</string>
-    <string name="about_send_bug_report">বাগ রিপোর্ট পাঠান</string>
-    <string name="bug_report_message">সংক্ষেপে সমস্যাটি বর্ণনা করুন</string>
-    <string name="bug_report_exporting_logs">লগ এক্সপোর্ট করা হচ্ছে…</string>
+    <string name="about_visit_github">GitHub পেজে যান</string>
     <string name="about_join_telegram">Telegram চ্যানেলে যোগ দিন</string>
-    <string name="email_address_copied">ইমেল ঠিকানা কপি করা হয়েছে</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">bdtipsntricks</string>
     <string name="not_installed">ইনস্টল করা হয়নি</string>
     <string name="not_install_summary">LSPosed ইনস্টল করা হয়নি</string>

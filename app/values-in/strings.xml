@@ -7,11 +7,8 @@
     <string name="Settings">Pengaturan</string>
     <string name="About">Tentang</string>
     <string name="module_repo">Repositori</string>
-    <string name="about_send_bug_report">Kirim laporan bug</string>
-    <string name="bug_report_message">Jelaskan secara singkat masalahnya</string>
-    <string name="bug_report_exporting_logs">Mengekspor log…</string>
+    <string name="about_visit_github">Kunjungi halaman GitHub</string>
     <string name="about_join_telegram">Gabung saluran Telegram</string>
-    <string name="email_address_copied">Alamat email disalin</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Neebe3289</string>
     <string name="not_installed">Tidak terpasang</string>
     <string name="not_install_summary">LSPosed tidak terpasang</string>

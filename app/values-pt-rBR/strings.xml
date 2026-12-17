@@ -7,11 +7,8 @@
     <string name="Settings">Configurações</string>
     <string name="About">Sobre</string>
     <string name="module_repo">Repositório</string>
-    <string name="about_send_bug_report">Enviar relatório de erro</string>
-    <string name="bug_report_message">Descreva brevemente o problema</string>
-    <string name="bug_report_exporting_logs">Exportando registros…</string>
+    <string name="about_visit_github">Visitar a página do GitHub</string>
     <string name="about_join_telegram">Entrar no canal do Telegram</string>
-    <string name="email_address_copied">Endereço de e-mail copiado</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">VD171, Dan, Hitalo, Luiz Renato, PedriR19</string>
     <string name="not_installed">Não instalado</string>
     <string name="not_install_summary">O LSPosed não está instalado</string>

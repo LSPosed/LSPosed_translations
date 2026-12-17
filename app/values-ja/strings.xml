@@ -7,11 +7,8 @@
     <string name="Settings">設定</string>
     <string name="About">本アプリについて</string>
     <string name="module_repo">リポジトリ</string>
-    <string name="about_send_bug_report">バグレポートを送信</string>
-    <string name="bug_report_message">問題を簡潔に説明してください</string>
-    <string name="bug_report_exporting_logs">ログをエクスポートしています…</string>
+    <string name="about_visit_github">GitHub ページを開く</string>
     <string name="about_join_telegram">Telegram チャンネルに参加</string>
-    <string name="email_address_copied">メールアドレスがコピーされました</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">yoshi818, a1678991, onichan255, karigane-cha</string>
     <string name="not_installed">未インストール</string>
     <string name="not_install_summary">LSPosed はインストールされていません</string>

@@ -7,11 +7,8 @@
     <string name="Settings">Ρυθμίσεις</string>
     <string name="About">Πληροφορίες</string>
     <string name="module_repo">Αποθετήριο</string>
-    <string name="about_send_bug_report">Αποστολή αναφοράς σφάλματος</string>
-    <string name="bug_report_message">Περιγράψτε σύντομα το πρόβλημα</string>
-    <string name="bug_report_exporting_logs">Εξαγωγή αρχείων καταγραφής…</string>
+    <string name="about_visit_github">Επίσκεψη στη σελίδα του GitHub</string>
     <string name="about_join_telegram">Συμμετοχή στο κανάλι Telegram</string>
-    <string name="email_address_copied">Η διεύθυνση email αντιγράφηκε</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Aristeidis Alexopoulos</string>
     <string name="not_installed">Μη εγκατεστημένο</string>
     <string name="not_install_summary">Το LSPosed δεν είναι εγκατεστημένο</string>

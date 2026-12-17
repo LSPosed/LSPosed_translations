@@ -7,11 +7,8 @@
 <string name="Settings">تەڭشەكلەر</string>
 <string name="About">ھەققىدە</string>
 <string name="module_repo">ئامبار</string>
-<string name="about_send_bug_report">خاتالىق دوكلاتى ئەۋەتىش</string>
-<string name="bug_report_message">مەسىلىنى قىسقىچە چۈشەندۈرۈڭ</string>
-<string name="bug_report_exporting_logs">خاتىرىلەر چىقىرىلىۋاتىدۇ…</string>
+<string name="about_visit_github">GitHub بېتىنى زىيارەت قىلىڭ</string>
 <string name="about_join_telegram">Telegram قانىلىغا قوشۇلۇڭ</string>
-<string name="email_address_copied">ئېلخەت ئادرېسى كۆچۈرۈلدى</string>
 <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">null</string>
 <string name="not_installed">قاچىلانمىغان</string>
 <string name="not_install_summary">LSPosed قاچىلانمىغان</string>

@@ -7,11 +7,8 @@
     <string name="Settings">Ustawienia</string>
     <string name="About">O aplikacji</string>
     <string name="module_repo">Repozytorium</string>
-    <string name="about_send_bug_report">Wyślij raport o błędzie</string>
-    <string name="bug_report_message">Krótko opisz problem</string>
-    <string name="bug_report_exporting_logs">Eksportowanie logów…</string>
+    <string name="about_visit_github">Odwiedź stronę na GitHubie</string>
     <string name="about_join_telegram">Dołącz do kanału Telegram</string>
-    <string name="email_address_copied">Skopiowano adres e-mail</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Adiker</string>
     <string name="not_installed">Nie zainstalowano</string>
     <string name="not_install_summary">LSPosed nie jest zainstalowany</string>

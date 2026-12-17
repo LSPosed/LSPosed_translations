@@ -7,11 +7,8 @@
     <string name="Settings">Налаштування</string>
     <string name="About">Про додаток</string>
     <string name="module_repo">Репозиторій</string>
-    <string name="about_send_bug_report">Надіслати звіт про помилку</string>
-    <string name="bug_report_message">Стисло опишіть проблему</string>
-    <string name="bug_report_exporting_logs">Експорт журналів…</string>
+    <string name="about_visit_github">Відвідати сторінку на GitHub</string>
     <string name="about_join_telegram">Приєднатися до каналу Telegram</string>
-    <string name="email_address_copied">Адресу електронної пошти скопійовано</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">AlexPechkin</string>
     <string name="not_installed">Не встановлено</string>
     <string name="not_install_summary">LSPosed не встановлено</string>

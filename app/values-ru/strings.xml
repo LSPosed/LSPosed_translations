@@ -7,11 +7,8 @@
     <string name="Settings">Настройки</string>
     <string name="About">О приложении</string>
     <string name="module_repo">Репозиторий</string>
-    <string name="about_send_bug_report">Отправить сообщение об ошибке</string>
-    <string name="bug_report_message">Кратко опишите проблему</string>
-    <string name="bug_report_exporting_logs">Экспорт логов…</string>
+    <string name="about_visit_github">Открыть страницу на GitHub</string>
     <string name="about_join_telegram">Присоединяйтесь к Telegram-каналу</string>
-    <string name="email_address_copied">Адрес электронной почты скопирован</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Ichigo</string>
 
     <string name="not_installed">Не установлен</string>

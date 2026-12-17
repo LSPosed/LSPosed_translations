@@ -7,11 +7,8 @@
     <string name="Settings">การตั้งค่า</string>
     <string name="About">เกี่ยวกับ</string>
     <string name="module_repo">คลังโมดูล</string>
-    <string name="about_send_bug_report">ส่งรายงานข้อบกพร่อง</string>
-    <string name="bug_report_message">อธิบายปัญหาที่พบโดยสรุป</string>
-    <string name="bug_report_exporting_logs">กำลังส่งออกบันทึก…</string>
+    <string name="about_visit_github">ไปที่หน้า GitHub</string>
     <string name="about_join_telegram">เข้าร่วมช่อง Telegram</string>
-    <string name="email_address_copied">คัดลอกที่อยู่อีเมลแล้ว</string>
     <string name="translators">null</string>
     <string name="not_installed">ไม่ได้ติดตั้ง</string>
     <string name="not_install_summary">ไม่ได้ติดตั้ง LSPosed</string>

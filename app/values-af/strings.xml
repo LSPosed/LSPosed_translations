@@ -7,11 +7,8 @@
     <string name="Settings">Instellings</string>
     <string name="About">Oor</string>
     <string name="module_repo">Bewaarplek</string>
-    <string name="about_send_bug_report">Stuur foutverslag</string>
-    <string name="bug_report_message">Beskryf kortliks die probleem</string>
-    <string name="bug_report_exporting_logs">Voer tans logboeke uit…</string>
+    <string name="about_visit_github">Besoek die GitHub-bladsy</string>
     <string name="about_join_telegram">Sluit aan by die Telegram-kanaal</string>
-    <string name="email_address_copied">E-posadres gekopieer</string>
     <string name="translators">null</string>
     <string name="not_installed">Nie geïnstalleer nie</string>
     <string name="not_install_summary">LSPosed is nie geïnstalleer nie</string>

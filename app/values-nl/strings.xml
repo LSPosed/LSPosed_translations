@@ -7,11 +7,8 @@
     <string name="Settings">Instellingen</string>
     <string name="About">Over</string>
     <string name="module_repo">Opslagplaats</string>
-    <string name="about_send_bug_report">Foutrapport verzenden</string>
-    <string name="bug_report_message">Beschrijf het probleem kort</string>
-    <string name="bug_report_exporting_logs">Logboeken worden geëxporteerd…</string>
+    <string name="about_visit_github">GitHub-pagina bezoeken</string>
     <string name="about_join_telegram">Deelnemen aan het Telegram-kanaal</string>
-    <string name="email_address_copied">E-mailadres gekopieerd</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Pandemic-XDA</string>
     <string name="not_installed">Niet geïnstalleerd</string>
     <string name="not_install_summary">LSPosed is niet geïnstalleerd</string>

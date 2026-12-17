@@ -7,11 +7,8 @@
     <string name="Settings">Seaded</string>
     <string name="About">Teave</string>
     <string name="module_repo">Hoidla</string>
-    <string name="about_send_bug_report">Saada veateade</string>
-    <string name="bug_report_message">Kirjeldage lühidalt probleemi</string>
-    <string name="bug_report_exporting_logs">Logide eksportimine…</string>
+    <string name="about_visit_github">Külasta GitHubi lehte</string>
     <string name="about_join_telegram">Liituge Telegrami kanaliga</string>
-    <string name="email_address_copied">E-posti aadress on kopeeritud</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Subaru Pan</string>
     <string name="not_installed">Pole installitud</string>
     <string name="not_install_summary">LSPosed ei ole installitud</string>

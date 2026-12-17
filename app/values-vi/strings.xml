@@ -7,11 +7,8 @@
     <string name="Settings">Cài đặt</string>
     <string name="About">Giới thiệu</string>
     <string name="module_repo">Kho</string>
-    <string name="about_send_bug_report">Gửi báo cáo lỗi</string>
-    <string name="bug_report_message">Mô tả ngắn gọn vấn đề</string>
-    <string name="bug_report_exporting_logs">Đang xuất nhật ký…</string>
+    <string name="about_visit_github">Truy cập trang GitHub</string>
     <string name="about_join_telegram">Tham gia kênh Telegram</string>
-    <string name="email_address_copied">Đã sao chép địa chỉ email</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">The Primal Pea</string>
     <string name="not_installed">Chưa cài đặt</string>
     <string name="not_install_summary">LSPosed chưa cài đặt</string>

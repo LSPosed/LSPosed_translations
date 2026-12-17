@@ -7,11 +7,8 @@
     <string name="Settings">ترتیبات</string>
     <string name="About">تفصیل</string>
     <string name="module_repo">مخزن۔</string>
-    <string name="about_send_bug_report">بگ رپورٹ بھیجیں</string>
-    <string name="bug_report_message">مختصراً مسئلہ بیان کریں</string>
-    <string name="bug_report_exporting_logs">نوشتہ جات برآمد کیے جا رہے ہیں…</string>
+    <string name="about_visit_github">GitHub صفحے پر جائیں</string>
     <string name="about_join_telegram">Telegram چینل میں شامل ہوں</string>
-    <string name="email_address_copied">ای میل ایڈریس کاپی ہو گیا</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">PGH Gaming Official</string>
     <string name="not_installed">یہ انسٹال نہیں ہے۔</string>
     <string name="not_install_summary">LSPosed انسٹال نہیں ہے۔</string>

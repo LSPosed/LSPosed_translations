@@ -7,11 +7,8 @@
     <string name="Settings">Inställningar</string>
     <string name="About">Om</string>
     <string name="module_repo">Förvar</string>
-    <string name="about_send_bug_report">Skicka felrapport</string>
-    <string name="bug_report_message">Beskriv problemet kort</string>
-    <string name="bug_report_exporting_logs">Exporterar loggar…</string>
+    <string name="about_visit_github">Besök GitHub-sidan</string>
     <string name="about_join_telegram">Gå med i Telegram-kanalen</string>
-    <string name="email_address_copied">E-postadressen har kopierats</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Anton J</string>
     <string name="not_installed">Inte installerad</string>
     <string name="not_install_summary">LSPosed är inte installerat</string>

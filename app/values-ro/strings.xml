@@ -7,11 +7,8 @@
     <string name="Settings">Setări</string>
     <string name="About">Despre</string>
     <string name="module_repo">Depozit</string>
-    <string name="about_send_bug_report">Trimite raportul de eroare</string>
-    <string name="bug_report_message">Descrie pe scurt problema</string>
-    <string name="bug_report_exporting_logs">Se exportă jurnalele…</string>
+    <string name="about_visit_github">Vizitează pagina GitHub</string>
     <string name="about_join_telegram">Alătură-te canalului Telegram</string>
-    <string name="email_address_copied">Adresă de e-mail copiată</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">Chele Ion, Igor Sorocean, br l12</string>
     <string name="not_installed">Nu este instalat</string>
     <string name="not_install_summary">LSPosed nu este instalat</string>

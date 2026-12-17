@@ -7,11 +7,8 @@
     <string name="Settings">تنظیمات</string>
     <string name="About">درباره</string>
     <string name="module_repo">مخزن</string>
-    <string name="about_send_bug_report">ارسال گزارش اشکال</string>
-    <string name="bug_report_message">مشکل را به‌طور خلاصه توضیح دهید</string>
-    <string name="bug_report_exporting_logs">در حال برون‌ریزی گزارش‌ها…</string>
+    <string name="about_visit_github">بازدید از صفحهٔ GitHub</string>
     <string name="about_join_telegram">عضویت در کانال تلگرام</string>
-    <string name="email_address_copied">نشانی ایمیل کپی شد</string>
     <string name="translators" comment="Dear translators, please add your home page here following the format. There can be more than one translator. So feel free to append yourself.">rezamqds</string>
     <string name="not_installed">نصب نشده</string>
     <string name="not_install_summary">LSPosed نصب نشده</string>
