@@ -142,7 +142,7 @@
     <string name="settings_backup_and_restore">Yedekle ve geri yükle</string>
     <string name="settings_backup_summary">Modül ve kapsam listelerini yedekle.</string>
     <string name="settings_restore_summary">Modül ve kapsam listelerini geri yükle.</string>
-    <string name="settings_backup">Yedek</string>
+    <string name="settings_backup">Yedekle</string>
     <string name="settings_backup_failed2">Yedekleme başarısız oldu:\n%s</string>
     <string name="enable_documentui">Lütfen DocumentsUI\'yi etkinleştirin</string>
     <string name="settings_restore">Geri yükle</string>
