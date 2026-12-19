@@ -14,7 +14,7 @@
     <string name="not_install_summary">LSPosed tidak terpasang</string>
     <string name="activated">Aktif</string>
     <string name="partial_activated">Aktif sebagian</string>
-    <string name="system_inject_fail_summary">Injeksi kerangka kerja sistem gagal</string>
+    <string name="system_inject_fail_summary">Injeksi Kerangka Kerja Sistem gagal</string>
     <string name="system_inject_fail"><![CDATA[Ini jarang terjadi dan mungkin disebabkan oleh <b>Magisk</b> atau beberapa modul Magisk berkualitas rendah.<br/>Coba nonaktifkan modul Magisk selain Zygisk dan LSPosed, atau kirimkan log lengkap kepada pengembang.]]></string>
     <string name="system_prop_incorrect_summary">Prop sistem salah</string>
     <string name="system_prop_incorrect"><![CDATA[Beberapa properti sistem yang diperlukan dihapus atau diubah.<br/>Modul terkadang tidak valid.]]></string>
@@ -103,7 +103,7 @@
     <string name="failed_to_save_scope_list">Gagal menyimpan ke daftar cakupan</string>
     <string name="scope_request_title">Permintaan Cakupan</string>
     <string name="scope_request_message">%1$s pada pengguna %2$s meminta untuk menambahkan aplikasi berikut ke cakupannya.</string>
-    <string name="scope_approve">Setujui</string>
+    <string name="scope_approve">Setuju</string>
     <string name="scope_deny">Tolak</string>
     <string name="never_ask_again">Jangan tanya lagi</string>
     <string name="scope_request_no_apps">Tidak ada aplikasi terpasang dalam permintaan ini</string>
@@ -119,7 +119,7 @@
     <string name="module_is_not_activated_yet">Modul Xposed belum diaktifkan</string>
     <string name="requested_by_module">Disarankan modul</string>
     <string name="update_available">Pembaruan tersedia: %1$s</string>
-    <string name="android_framework">Kerangka kerja sistem</string>
+    <string name="android_framework">Kerangka Kerja Sistem</string>
     <string name="menu_backup">Cadangkan</string>
     <string name="menu_restore">Pulihkan</string>
     <string name="force_stop">Paksa berhenti</string>
@@ -130,7 +130,7 @@
 
     <!-- ModulesActivity and AppListActivity -->
     <string name="modules_other_app">Lihat di aplikasi lain</string>
-    <string name="module_app_info">Informasi aplikasi</string>
+    <string name="module_app_info">Info aplikasi</string>
     <string name="list_empty">¯\\\\_(ツ)_\/¯\nTidak ada apa-apa di sini</string>
 
     <!-- SettingsActivity -->
@@ -153,7 +153,7 @@
     <string name="repo_cdn_default">Bawaan</string>
     <string name="repo_cdn_backup">Cadangan</string>
     <string name="settings_show_hidden_icon_apps_enabled">Paksa aplikasi untuk menampilkan ikon peluncur</string>
-    <string name="settings_show_hidden_icon_apps_enabled_summary">Setelah Android 10, aplikasi tidak diizinkan menyembunyikan ikon peluncurnya. Matikan untuk menonaktifkan fitur sistem ini</string>
+    <string name="settings_show_hidden_icon_apps_enabled_summary">Setelah Android 10, aplikasi tidak diizinkan menyembunyikan ikon peluncurnya. Matikan untuk menonaktifkan fitur sistem ini.</string>
     <string name="settings_group_system">Sistem</string>
     <string name="settings_language">Bahasa</string>
     <string name="settings_translation_contributors">Kontributor terjemahan</string>
@@ -168,25 +168,25 @@
     <string name="settings_xposed_api_call_protection">Proteksi panggilan API Xposed</string>
     <string name="settings_xposed_api_call_protection_summary">Memblokir kode modul yang dimuat secara dinamis untuk menggunakan API Xposed, ini mungkin mengganggu beberapa modul namun lebih aman</string>
     <string name="settings_disable_inline_hooks">Nonaktifkan inline hook</string>
-    <string name="settings_disable_inline_hooks_summary">Menonaktifkan inline hook untuk aplikasi yang terdaftar. Ini berisiko menyebabkan malfungsi atau rusak acak. Gunakan hanya jika aplikasi tertentu tidak dapat dibuka</string>
+    <string name="settings_disable_inline_hooks_summary">Menonaktifkan inline hook untuk aplikasi yang terdaftar. Ini berisiko menyebabkan malfungsi atau rusak acak. Gunakan hanya jika aplikasi tertentu tidak dapat dibuka.</string>
     <string name="failed_to_save_disable_inline_hooks_list">Gagal menyimpan daftar aplikasi dengan inline hook yang dinonaktifkan</string>
     <string name="settings_enable_predictive_back">Gestur kembali prediktif</string>
     <string name="settings_enable_predictive_back_summary">Aktifkan dukungan untuk gestur kembali prediktif</string>
-    <string name="settings_enable_swipe_dismiss">Gestur geser kembali</string>
+    <string name="settings_enable_swipe_dismiss">Gestur geser untuk kembali</string>
     <string name="settings_enable_swipe_dismiss_summary">Geser dari tepi layar untuk kembali ke halaman sebelumnya</string>
     <string name="settings_tapjacking_protection">Mitigasi tapjacking</string>
     <string name="settings_tapjacking_protection_summary">Memblokir input sentuhan saat antarmuka tertutup untuk mencegah serangan tapjacking</string>
 
     <!-- Module Repo -->
-    <string name="module_readme">Baca Aku</string>
+    <string name="module_readme">Baca Saya</string>
     <string name="module_releases">Rilis</string>
-    <string name="module_information">Informasi</string>
+    <string name="module_information">Info</string>
     <string name="module_information_homepage">Halaman utama</string>
     <string name="module_information_source_url">Kode sumber</string>
     <string name="module_information_collaborators">Kolaborator</string>
     <string name="module_release_view_assets">Aset</string>
-    <string name="menu_open_in_browser">Buka di browser</string>
-    <string name="menu_share">Bagikan</string>
+    <string name="menu_open_in_browser">Buka di peramban</string>
+    <string name="menu_share">Berbagi</string>
     <string name="module_release_load_more">Tampilkan versi lama</string>
     <string name="module_release_no_more">Tidak ada rilis</string>
     <string name="sort_upgradable_first">Dapat ditingkatkan dahulu</string>
@@ -227,20 +227,20 @@
     <string name="developer_mode_summary">Izinkan pengelolaan pengaturan dan cakupan LSPosed menggunakan alat CLI</string>
     <string name="safe_mode_disabled_title">Nonaktifkan mode aman</string>
     <string name="safe_mode_disabled_summary">Cegah masuk ke mode aman saat komponen sistem terus berhenti</string>
-    <string name="hook_debug_summary">Izinkan pencatatan informasi debug hook dari proses di-hook yang dapat memengaruhi kinerja</string>
-    <string name="dump_hook_debug_title">Ekstrak info debug hook</string>
-    <string name="dump_hook_debug_summary">Ekstrak informasi debug hook ke /data/adb/lspd/log</string>
-    <string name="dump_hook_success">Berhasil diekstrak ke %s</string>
-    <string name="dump_hook_failed">Gagal mengekstrak</string>
+    <string name="hook_debug_summary">Izinkan simpan informasi debugging hook dari proses yang di-hook, yang dapat memengaruhi performa</string>
+    <string name="dump_hook_debug_title">Simpan info debug hook</string>
+    <string name="dump_hook_debug_summary">Simpan info debug hook ke /data/adb/lspd/log</string>
+    <string name="dump_hook_success">Disimpan ke %s</string>
+    <string name="dump_hook_failed">Gagal menyimpan</string>
     <string name="log_to_daemon_title">Log ke daemon</string>
-    <string name="log_to_daemon_summary">Hal ini dapat mencegah aplikasi membaca log modul, tetapi dapat memengaruhi kinerja</string>
+    <string name="log_to_daemon_summary">Hal ini dapat mencegah aplikasi membaca log modul, tetapi dapat memengaruhi performa</string>
     <plurals name="disable_success_message">
         <item quantity="other">Modul %d dinonaktifkan</item>
     </plurals>
 
     <!-- Compose Activity -->
-    <string name="follow_system">Sistem</string>
-    <string name="unknown_author">Pengembang tidak diketahui</string>
+    <string name="follow_system">Ikuti sistem</string>
+    <string name="unknown_author">Pembuat tidak diketahui</string>
     <string name="unknown_version">Versi tidak diketahui</string>
     <string name="unknown_asset">Aset tidak diketahui</string>
     <string name="download_asset">Unduh</string>
@@ -259,10 +259,10 @@
     <string name="settings_ui_summary">Pilih gaya antarmuka</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_theme_summary">Pilih mode tema aplikasi</string>
-    <string name="settings_theme_mode_system">Sistem</string>
+    <string name="settings_theme_mode_system">Ikuti sistem</string>
     <string name="settings_theme_mode_light">Terang</string>
     <string name="settings_theme_mode_dark">Gelap</string>
-    <string name="settings_theme_mode_monet_system">Monet (Sistem)</string>
+    <string name="settings_theme_mode_monet_system">Monet (Ikuti sistem)</string>
     <string name="settings_theme_mode_monet_light">Monet (Terang)</string>
     <string name="settings_theme_mode_monet_dark">Monet (Gelap)</string>
     <string name="settings_key_color">Warna aksen</string>
@@ -275,6 +275,8 @@
     <string name="settings_theme_pure_black_summary">Gunakan latar belakang hitam pekat dalam mode gelap</string>
     <string name="settings_theme_group_interface">Antarmuka</string>
     <string name="settings_theme_group_navigation">Navigasi</string>
+    <string name="settings_navigation_badge">Lencana navigasi</string>
+    <string name="settings_navigation_badge_summary">Tampilkan jumlah modul aktif dan pembaruan tersedia pada bilah navigasi</string>
     <string name="settings_palette_style">Gaya palet</string>
     <string name="settings_palette_style_summary">Algoritma tonal yang digunakan untuk menghasilkan palet Material 3</string>
     <string name="settings_color_spec">Spesifikasi warna</string>
