@@ -17,12 +17,12 @@
     <string name="system_inject_fail_summary">系統框架注入失敗</string>
     <string name="system_inject_fail"><![CDATA[這是極罕見的情況，可能是由 <b>Magisk</b> 或低質 Magisk 模組導致的。<br/>請嘗試停用除 Zygisk 和 LSPosed 外的其他 Magisk 模組，或向開發者提供完整日誌。]]></string>
     <string name="system_prop_incorrect_summary">系統屬性異常</string>
-    <string name="system_prop_incorrect"><![CDATA[部分必須的系統屬性被刪除或被修改，<br/>模組可能會隨機失效。]]></string>
+    <string name="system_prop_incorrect"><![CDATA[部分必要的系統屬性被刪除或被修改，<br/>模組可能會隨機失效。]]></string>
     <string name="hyrt_unavailable_summary">HyperOS Runtime 注入失敗</string>
     <string name="hyrt_unavailable">偵測到 HyperOS Runtime，但 Zygisk Next API 無法使用。原生模組將不會載入 HyperOS Runtime 行程。</string>
     <string name="need_update">需要更新</string>
     <string name="developer_warning_title">給模組開發者的提示</string>
-    <string name="developer_warning_summary">請在 Android Studio 上停用部署最佳化，或使用 `gradlew installDebug` 命令進行安裝，否則無法更新模組。</string>
+    <string name="developer_warning_summary">請在 Android Studio 上停用部署最佳化，或使用 `gradlew installDebug` 指令進行安裝，否則無法更新模組。</string>
     <string name="info_manager_package_name">管理員套件名稱</string>
     <string name="info_system_version">系統版本</string>
     <string name="info_device">裝置</string>
@@ -74,7 +74,7 @@
     <string name="module_install_failed">模組安裝失敗</string>
     <string name="install_to_user">為使用者 %s 安裝</string>
     <string name="expand">展開</string>
-    <string name="collapse">收起</string>
+    <string name="collapse">摺疊</string>
     <string name="reset_scope_request_setting">重設作用域請求設定</string>
     <string name="reset_scope_request_setting_done">已重設作用域請求設定</string>
     <!-- AppListActivity -->
@@ -83,13 +83,13 @@
     <string name="compile_speed_msg">最佳化中…</string>
     <string name="compile_done">最佳化完成</string>
     <string name="app_launch">執行</string>
-    <string name="compile_failed">最佳化失敗：傳回值為空</string>
+    <string name="compile_failed">最佳化失敗：回傳值為空</string>
     <string name="compile_failed_with_info">最佳化失敗：</string>
     <string name="sort_by_name">應用程式名稱</string>
     <string name="sort_by_package_name">套件名稱</string>
     <string name="sort_by_install_time">安裝時間</string>
     <string name="sort_by_update_time">更新時間</string>
-    <string name="sort_reverse">倒序</string>
+    <string name="sort_reverse">反向排序</string>
     <string name="menu_show_system_apps">系統應用程式</string>
     <string name="menu_sort">排序</string>
     <string name="enable_module">啟用模組</string>
@@ -113,7 +113,7 @@
     <string name="deselect_all">清空已選</string>
     <string name="deselect_all_message">清空所有已選的應用程式？</string>
     <string name="module_is_not_activated_yet">Xposed 模組尚未啟用</string>
-    <string name="requested_by_module">推薦應用</string>
+    <string name="requested_by_module">模組推薦</string>
     <string name="update_available">可用更新：%1$s</string>
     <string name="android_framework">系統框架</string>
     <string name="menu_backup">備份</string>
@@ -145,9 +145,9 @@
     <string name="dns_over_http_summary">解決某些地區的 DNS 污染問題</string>
     <string name="settings_repo_cdn">模組倉庫 CDN</string>
     <string name="repo_cdn_default">預設</string>
-    <string name="repo_cdn_backup">備份</string>
-    <string name="settings_show_hidden_icon_apps_enabled">強制顯示桌面圖示</string>
-    <string name="settings_show_hidden_icon_apps_enabled_summary">在 Android 10 或更高版本，應用程式不再允許隱藏桌面圖示。關閉該選項以停用此功能。</string>
+    <string name="repo_cdn_backup">備用</string>
+    <string name="settings_show_hidden_icon_apps_enabled">強制顯示啟動器圖示</string>
+    <string name="settings_show_hidden_icon_apps_enabled_summary">在 Android 10 或更高版本，應用程式不再允許隱藏啟動器圖示。關閉此項以停用該功能。</string>
     <string name="settings_group_system">系統</string>
     <string name="settings_language">語言</string>
     <string name="settings_translation_contributors">譯者</string>
@@ -161,22 +161,22 @@
     <string name="update_channel_nightly">每夜版</string>
     <string name="settings_xposed_api_call_protection">Xposed API 呼叫保護</string>
     <string name="settings_xposed_api_call_protection_summary">阻止模組動態載入的程式碼使用 Xposed API，這可能會使某些模組失效，但有利於安全性</string>
-    <string name="settings_disable_inline_hooks">停用內聯 Hook</string>
-    <string name="settings_disable_inline_hooks_summary">停用清單中應用程式的內聯 Hook。這可能導致隨機故障和當機，僅當無法開啟特定應用程式時使用</string>
-    <string name="failed_to_save_disable_inline_hooks_list">無法儲存停用內聯 Hook 的應用程式清單</string>
+    <string name="settings_disable_inline_hooks">停用內聯掛鉤</string>
+    <string name="settings_disable_inline_hooks_summary">停用清單中應用程式的內聯掛鉤。這可能導致隨機故障和當機，僅當無法開啟特定應用程式時使用</string>
+    <string name="failed_to_save_disable_inline_hooks_list">無法儲存停用內聯掛鉤的應用程式清單</string>
     <string name="settings_enable_predictive_back">預測性返回手勢</string>
     <string name="settings_enable_predictive_back_summary">啟用對預測性返回手勢的支援</string>
-    <string name="settings_enable_swipe_dismiss">橫移返回手勢</string>
-    <string name="settings_enable_swipe_dismiss_summary">從螢幕邊緣橫移返回上一頁</string>
+    <string name="settings_enable_swipe_dismiss">側滑返回手勢</string>
+    <string name="settings_enable_swipe_dismiss_summary">從螢幕邊緣滑動返回上一頁</string>
     <string name="settings_tapjacking_protection">輕觸劫持防護</string>
     <string name="settings_tapjacking_protection_summary">在介面被遮擋時阻擋觸控事件，以防止輕觸劫持攻擊</string>
     <string name="developer_mode_title">開發者模式</string>
     <string name="developer_mode_summary">允許使用 CLI 工具管理 LSPosed 設定和作用域</string>
     <string name="safe_mode_disabled_title">停用安全模式</string>
-    <string name="safe_mode_disabled_summary">防止系統組件不斷停止運作時進入安全模式</string>
+    <string name="safe_mode_disabled_summary">防止系統元件不斷停止運作時進入安全模式</string>
 
     <!-- Module Repo -->
-    <string name="module_readme">自述檔案</string>
+    <string name="module_readme">自述說明</string>
     <string name="module_releases">版本</string>
     <string name="module_information">資訊</string>
     <string name="module_information_homepage">首頁</string>
@@ -219,11 +219,11 @@
         <item quantity="other">%d 個模組將被停用\n此操作無法復原</item>
     </plurals>
     <string name="disable_success_title">成功</string>
-    <string name="hook_debug_title">Hook 偵錯</string>
+    <string name="hook_debug_title">掛鉤偵錯</string>
     <string name="debugging_title">偵錯</string>
-    <string name="hook_debug_summary">允許傾印被 Hook 行程的 Hook 偵錯資訊，可能影響效能</string>
-    <string name="dump_hook_debug_title">傾印 Hook 偵錯資訊</string>
-    <string name="dump_hook_debug_summary">傾印 Hook 偵錯資訊到 /data/adb/lspd/log</string>
+    <string name="hook_debug_summary">允許傾印被掛鉤行程的掛鉤偵錯資訊，可能影響效能</string>
+    <string name="dump_hook_debug_title">傾印掛鉤偵錯資訊</string>
+    <string name="dump_hook_debug_summary">傾印掛鉤偵錯資訊到 /data/adb/lspd/log</string>
     <string name="dump_hook_success">已傾印至 %s</string>
     <string name="dump_hook_failed">傾印失敗</string>
     <string name="log_to_daemon_title">輸出日誌到守護行程</string>
@@ -240,7 +240,7 @@
     <string name="download_asset">下載</string>
     <string name="nav_back">返回</string>
     <string name="nav_rail_expand">展開導覽列</string>
-    <string name="nav_rail_collapse">收起導覽列</string>
+    <string name="nav_rail_collapse">摺疊導覽列</string>
     <string name="menu">選單</string>
     <string name="menu_filter">篩選</string>
 
